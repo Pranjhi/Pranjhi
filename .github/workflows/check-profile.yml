@@ -3,11 +3,17 @@ name: Check profile changes
 on:
   pull_request:
     paths:
+      - README.md
+      - projects/**
+      - assets/**
       - scripts/**
       - .github/workflows/check-profile.yml
   push:
     branches: [main]
     paths:
+      - README.md
+      - projects/**
+      - assets/**
       - scripts/**
       - .github/workflows/check-profile.yml
 
@@ -24,5 +30,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Run generator tests
+      - name: Run regression tests
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
+
+      - name: Validate profile links and SVGs
+        run: python3 scripts/validate_profile.py
