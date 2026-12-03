@@ -1,18 +1,24 @@
 # Profile maintenance and sources
 
-The public profile is `README.md` in **Pranjhi/Pranjhi**. GitHub renders its native Markdown; custom artwork lives in `assets/universe/`. See [DESIGN.md](DESIGN.md) for the implemented visual system and [artwork provenance](assets/universe/PROVENANCE.md) for evidence and screenshot origins.
+The public profile is `README.md` in **Pranjhi/Pranjhi**. GitHub renders its native Markdown; current header artwork lives in `assets/profile/`. See [DESIGN.md](DESIGN.md) for the implemented compact design and [current provenance](assets/profile/PROVENANCE.md) for artwork and screenshot origins. [Legacy provenance](assets/universe/PROVENANCE.md) preserves earlier evidence verification and PRANJHI.EXE asset history.
 
 ## Generate and check
 
 Python 3 is sufficient for artwork, tests and validation; these tasks use the standard library.
 
 ```sh
-python3 scripts/build_brand.py
+python3 scripts/build_profile_header.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 scripts/validate_profile.py
 ```
 
-The artwork generator writes 21 local SVGs, including desktop/mobile hero, role strip, stack, seven credential/recognition pairs and footer. Commit the generated SVGs with source changes. Existing certificate scans and real project screenshots are preserved.
+The current generator writes eight local SVGs in `assets/profile/`: desktop/mobile banner and role-strip pairs, plus four contact badges. Commit the generated SVGs with source changes. Existing certificate scans, five real application screenshots and the activity generator are preserved.
+
+The README uses a compact native GitHub hierarchy with visible experience, a three-row/two-column project table, a native skill table, linked credential text and a separate honours section. Five tiles describe actual applications; the sixth clearly identifies an external Freewrite contribution. [sharma-prawal](https://github.com/sharma-prawal), inspected on 4 December 2026, inspired hierarchy and compact presentation only. The user clarified: “Use it as inspiration only.” Identity, artwork, wording and personal facts remain Pranjhi’s.
+
+### Archived artwork
+
+`scripts/build_brand.py` remains available to regenerate the 21 legacy SVGs in `assets/universe/` (hero, roles, stack, seven credential/recognition pairs and footer). Run `python3 scripts/build_brand.py` only when maintaining that archive. These assets no longer describe the current README layout; their original authored-vector and evidence provenance remains in `assets/universe/PROVENANCE.md`.
 
 ## Local preview
 
@@ -22,7 +28,7 @@ python3 -m venv .preview-venv
 .preview-venv/bin/python scripts/preview_profile.py --port 8766
 ```
 
-Open `http://127.0.0.1:8766/` for dark or `/light` for light. Review desktop and mobile layouts. This is an approximation of GitHub's layout and sanitizer; Python Markdown also does not render Markdown inside HTML disclosures exactly like GitHub. Verify the final profile on GitHub. GitHub and image proxies control SVG animation behavior and caching; all visuals retain static content, alt text and native link fallbacks. The annual calendar is an overview at phone widths, not a touch-sized data explorer.
+Open `http://127.0.0.1:8766/` for dark or `/light` for light. Review desktop and mobile layouts. This is an approximation of GitHub's layout and sanitizer; Python Markdown also does not render Markdown inside HTML disclosures exactly like GitHub. Verify the final profile on GitHub. GitHub and image proxies control SVG animation behavior and caching; all visuals retain static content, alt text and native link fallbacks. The annual calendar is an overview at phone widths. The project table remains two columns on mobile, so screenshots are smaller and descriptions wrap; the preview does not promise custom table stacking.
 
 ## Activity data and Actions
 
@@ -38,12 +44,15 @@ For an optional local refresh, provide `GH_TOKEN` or `GITHUB_TOKEN` through your
 
 - Five running applications use retained real screenshots. All five demo URLs returned HTTP 200 during the final check on 4 December 2026 (India time).
 - Portfolio and Spider Buddy link to honest technical notes because public application-source repositories are not published.
+- The Freewrite tile is an external contribution, not a sixth owned application. Its unedited raster is copied from `../growth/evidence/freewrite-conversation-id.jpg`, a local preview of an imported upstream public XML fixture illustrating the seven-line conversation-ID fix. [Upstream PR #5](https://github.com/Loupystudio-software/Freewrite/pull/5) was verified open and unmerged on 4 December 2026; no merge or upstream acceptance is claimed.
 - Claude Architect verification, issuer and dates are recorded in the provenance document. Course completions remain distinct from exam credentials.
 - Star Performer and solved-problem totals preserve supplied profile facts; independent verification is not claimed. Professional recognition is not a GitHub-native achievement badge.
 - The current scope is the personal profile repository. Application repositories and Data Refinery are outside this task.
 
-## Final local review
+## Local review and remaining limits
 
-The final label-removal pass was checked at desktop (1280px) and mobile (390px): the hero and credential titles render without the removed decorative kickers, navigation anchors resolve, all README images load, and the mobile document has no horizontal overflow. All 18 regression tests and the local profile validator pass. The prior broader desktop/mobile light/dark captures remain local review evidence; they are ignored by Git.
+Current desktop (1280px) and mobile (390px) screenshots in both light and dark themes are retained locally under `.impeccable/review/reference-layout/`; they are ignored by Git. They show the compact header, native sections and two-column project table. The independent reviewer marked both requested fixes resolved and gave a finding-scoped “ship” disposition, with both listed findings resolved. This disposition covers the reviewed findings, not an exhaustive audit.
 
-The PR and its Actions checks are the publishing record. GitHub's live renderer remains the final authority for Markdown, image proxy behavior and animation support.
+All 18 regression tests and the local profile validator passed. The Impeccable context launcher and detector could not execute because of `Permission denied`; neither is claimed as passing. All five application demo URLs returned HTTP 200 when rechecked on 4 December 2026 (India time). An HTTP response confirms availability, not every application feature.
+
+The PR and its Actions checks are the publishing record. GitHub's live renderer remains the final authority for Markdown, image proxy behavior, table sizing and animation support. The current local review does not establish final GitHub publication or a merged PR.
