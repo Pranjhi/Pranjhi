@@ -16,6 +16,6 @@ The surrounding interface presents project work, professional experience, creden
 
 ## Availability
 
-This overview reflects my local project source. A public source repository and deployed demo URL have not yet been confirmed.
+[Open the live portfolio](https://pranjhi-portfolio.vercel.app). A public source repository has not yet been confirmed.
 
 [Request a walkthrough](mailto:pranjhisingh2208@gmail.com?subject=Cursor-tracking%20portfolio%20walkthrough) · [Back to profile](../README.md)
