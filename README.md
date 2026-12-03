@@ -68,7 +68,7 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 
 Interfaces, full-stack applications, and experiments in interaction. Select a cover to explore the work.
 
-<sub>Portfolio, Spider Buddy, and Tandem show real application captures. Mobile Vista and Video Discovery use illustrated covers.</sub>
+<sub>All project covers below are real captures of the running applications.</sub>
 
 <a href="projects/cursor-tracking-portfolio.md"><img src="assets/projects/cursor-portfolio-real.jpg" width="100%" alt="Cursor-Tracking Portfolio — actual application screenshot" /></a>
 
@@ -91,15 +91,15 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
 [Live web preview →](https://spider-buddy.vercel.app) · [Project overview](projects/spider-buddy.md)
 
 
-<a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/projects/mobile-vista.svg" width="100%" alt="Mobile Vista — illustrated project cover" /></a>
+<a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/projects/mobile-vista-real.jpg" width="100%" alt="Mobile Vista — actual application screenshot" /></a>
 
 ### [Mobile Vista](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
-**A full-stack mobile catalogue and management application.** React interfaces for device listings, filtering, detail views, editing, and bulk-upload workflows, backed by Express APIs and MongoDB models. The repository includes JWT authentication middleware, validation, upload-error records, and test tooling.
+**A considered device catalog with a MERN foundation.** Search and filter the original sample collection, save a shortlist, compare up to three devices, and export filtered results. The local API uses Express and MongoDB; the public demo is an explicitly labelled sample catalog. Existing management workflows remain in the source.
 
 `React` `Ant Design` `Node.js` `Express` `MongoDB` `TypeScript` `JWT`
 
-[Explore repository →](https://github.com/Pranjhi/mobile-viesta-by-mern)
+[Live sample catalog →](https://mobile-vista-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
 <a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/projects/kanban-board-real.jpg" width="100%" alt="Kanban Board — actual application screenshot" /></a>
 
@@ -111,15 +111,15 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
 
 [Live workspace →](https://tandem-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/Kanban-Board)
 
-<a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/projects/video-discovery.svg" width="100%" alt="YouTube Clone — illustrated project cover" /></a>
+<a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/projects/video-discovery-real.jpg" width="100%" alt="Frame — actual application screenshot" /></a>
 
-### [YouTube Clone](https://github.com/Pranjhi/My-YouTube-Clone)
+### [Frame — Video Discovery](https://github.com/Pranjhi/My-YouTube-Clone)
 
-**A video discovery interface built with React.** Source components cover category feeds, search, channel pages, video playback, related videos, and API-supplied view and like counts. Uses Material UI components and React Router.
+**A quieter space for finding a good watch.** An editorial React interface with verified YouTube videos, real embedded playback, search and category filters, plus browser-local watch-later, likes and recently opened history. Uses a curated collection, with no invented engagement statistics.
 
-`React` `JavaScript` `Material UI` `React Router` `API integration`
+`React` `JavaScript` `YouTube Embed` `Local Storage` `Lucide`
 
-[Explore repository →](https://github.com/Pranjhi/My-YouTube-Clone)
+[Live video space →](https://frame-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/My-YouTube-Clone)
 
 ## Technical toolkit
 
@@ -201,3 +201,4 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
   <a href="mailto:pranjhisingh2208@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/Pranjhi?tab=repositories">GitHub</a>
 </p>
+
