@@ -1,0 +1,6 @@
+# Local preview evidence and Python caches
+.impeccable/review/
+.preview-venv/
+__pycache__/
+*.pyc
+.env*
