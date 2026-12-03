@@ -66,6 +66,12 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 
 ## Selected projects
 
+Interfaces, full-stack applications, and experiments in interaction. Select a cover to explore the work.
+
+<sub>Custom project illustrations · project details and availability are documented in the linked overviews.</sub>
+
+<a href="projects/cursor-tracking-portfolio.md"><img src="assets/projects/cursor-portfolio.svg" width="100%" alt="Cursor-Tracking Portfolio — illustrated project cover" /></a>
+
 ### [Cursor-Tracking Portfolio](projects/cursor-tracking-portfolio.md)
 
 **A personal portfolio with a portrait that follows your cursor.** Uses canvas rendering and preloaded portrait frames to respond to pointer movement, with a neutral resting pose, reduced-motion support, and a static portrait fallback for touch devices. The surrounding portfolio presents my work, credentials, and career through an animated interface.
@@ -73,6 +79,8 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 `React` `TypeScript` `Canvas 2D` `Pointer Events` `GSAP` `Vite`
 
 [Read the project overview →](projects/cursor-tracking-portfolio.md)
+
+<a href="projects/spider-buddy.md"><img src="assets/projects/spider-buddy.svg" width="100%" alt="Spider Buddy — illustrated project cover" /></a>
 
 ### [Spider Buddy](projects/spider-buddy.md)
 
@@ -83,6 +91,8 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 [Read the project overview →](projects/spider-buddy.md)
 
 
+<a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/projects/mobile-vista.svg" width="100%" alt="Mobile Vista — illustrated project cover" /></a>
+
 ### [Mobile Vista](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
 **A full-stack mobile catalogue and management application.** React interfaces for device listings, filtering, detail views, editing, and bulk-upload workflows, backed by Express APIs and MongoDB models. The repository includes JWT authentication middleware, validation, upload-error records, and test tooling.
@@ -91,6 +101,8 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 
 [Explore repository →](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
+<a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/projects/kanban-board.svg" width="100%" alt="Kanban Board — illustrated project cover" /></a>
+
 ### [Kanban Board](https://github.com/Pranjhi/Kanban-Board)
 
 **An API-driven ticket board with configurable views.** A React interface that fetches ticket data and exposes grouping controls for user, status, and priority, alongside ordering controls for priority and title.
@@ -98,6 +110,8 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 `React` `JavaScript` `CSS` `REST API`
 
 [Explore repository →](https://github.com/Pranjhi/Kanban-Board)
+
+<a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/projects/video-discovery.svg" width="100%" alt="YouTube Clone — illustrated project cover" /></a>
 
 ### [YouTube Clone](https://github.com/Pranjhi/My-YouTube-Clone)
 
