@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T01:15:00+05:30",
+  "title": "Design System: PRANJHI.EXE",
+  "extensions": {
+    "motion": [
+      {
+        "name": "role-cycle",
+        "value": "15s step-end infinite",
+        "purpose": "Rotate the three engineering roles; disable for reduced motion."
+      },
+      {
+        "name": "typing",
+        "value": "5s steps(26,end) infinite",
+        "purpose": "Reveal role text within the SVG."
+      },
+      {
+        "name": "terminal-flow",
+        "value": "6s ease-out 1 both",
+        "purpose": "One entrance stroke within the terminal illustration."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-artwork",
+        "value": "600px"
+      }
+    ],
+    "shadows": []
+  },
+  "components": [
+    {
+      "name": "Hero",
+      "kind": "custom",
+      "description": "Geometric wordmark and illustrative engineering terminal.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"386\" viewBox=\"0 0 980 386\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">PRANJHI.EXE \u2014 Building Beyond Code. Pranjhi Singh, software engineer with 3+ years of experience.</title><desc id=\"desc\">Custom Pranjhi Singh portfolio artwork. All credential evidence is linked in the README.</desc>\n<defs><linearGradient id=\"surface\" x2=\"1\" y2=\"1\"><stop stop-color=\"#1e1b30\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient><linearGradient id=\"edge\"><stop stop-color=\"#a793e0\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#414257\"/><stop offset=\"1\" stop-color=\"#79bfc8\" stop-opacity=\".6\"/></linearGradient></defs>\n<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}.motion{animation:flow 6s ease-out 1 both}@keyframes flow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.motion{animation:none}.cursor{animation:none}}</style>\n<rect x=\".5\" y=\".5\" width=\"979\" height=\"385\" rx=\"18\" fill=\"url(#surface)\" stroke=\"url(#edge)\"/><g transform=\"translate(43 87) scale(0.9)\" fill=\"none\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" stroke-width=\"6.4\"><path d=\"M0 64V0H27Q43 0 43 17T27 34H0\" transform=\"translate(0 0)\" stroke=\"#f4f2ff\"/><path d=\"M0 64V0H27Q43 0 43 17T27 34H0M25 34L46 64\" transform=\"translate(59 0)\" stroke=\"#f4f2ff\"/><path d=\"M0 64L21 0H25L46 64M9 41H37\" transform=\"translate(118 0)\" stroke=\"#f4f2ff\"/><path d=\"M0 64V0H3L43 64H46V0\" transform=\"translate(177 0)\" stroke=\"#f4f2ff\"/><path d=\"M43 0V45Q43 64 22 64T0 43\" transform=\"translate(236 0)\" stroke=\"#f4f2ff\"/><path d=\"M0 0V64M45 0V64M0 31H45\" transform=\"translate(295 0)\" stroke=\"#f4f2ff\"/><path d=\"M0 0H26M13 0V64M0 64H26\" transform=\"translate(354 0)\" stroke=\"#f4f2ff\"/><path d=\"M393 61h1\" stroke=\"#b39aff\" stroke-width=\"7\"/><path d=\"M44 0H0V64H44M0 31H35\" transform=\"translate(412 0)\" stroke=\"#b39aff\"/><path d=\"M0 0L44 64M44 0L0 64\" transform=\"translate(471 0)\" stroke=\"#b39aff\"/><path d=\"M44 0H0V64H44M0 31H35\" transform=\"translate(530 0)\" stroke=\"#b39aff\"/></g><text x=\"41\" y=\"207\" font-size=\"33\" fill=\"#f4f2ff\" font-weight=\"600\" >Building Beyond Code</text><text x=\"41\" y=\"248\" font-size=\"20\" fill=\"#b6b3ce\" font-weight=\"400\" >Turning complex problems into</text><text x=\"41\" y=\"277\" font-size=\"20\" fill=\"#b6b3ce\" font-weight=\"400\" >elegant digital experiences.</text><path d=\"M42 313H590\" stroke=\"#39354c\"/><text x=\"42\" y=\"346\" font-size=\"15\" fill=\"#86e5e9\" font-weight=\"700\" >3+ YEARS</text><text x=\"162\" y=\"346\" font-size=\"12\" fill=\"#b6b3ce\" font-weight=\"400\" letter-spacing=\"1\">SOFTWARE ENGINEERING</text><g transform=\"translate(639 64)\"><rect width=\"300\" height=\"246\" rx=\"12\" fill=\"#11121c\" stroke=\"#48415e\"/><path d=\"M0 39H300\" stroke=\"#393349\"/><circle cx=\"18\" cy=\"20\" r=\"3\" fill=\"#9583ba\"/><circle cx=\"32\" cy=\"20\" r=\"3\" fill=\"#6e6788\"/><circle cx=\"46\" cy=\"20\" r=\"3\" fill=\"#4b5065\"/><text x=\"64\" y=\"24\" font-size=\"11\" fill=\"#b6b3ce\" font-weight=\"400\" class=\"mono\">engineering.workspace</text><text x=\"19\" y=\"72\" font-size=\"13\" fill=\"#86e5e9\" font-weight=\"400\" class=\"mono\">const engineer = {</text><text x=\"19\" y=\"101\" font-size=\"13\" fill=\"#b6b3ce\" font-weight=\"400\" class=\"mono\">  name: &quot;Pranjhi&quot;,</text><text x=\"19\" y=\"130\" font-size=\"13\" fill=\"#b39aff\" font-weight=\"400\" class=\"mono\">  stack: &quot;MERN&quot;,</text><text x=\"19\" y=\"159\" font-size=\"13\" fill=\"#b6b3ce\" font-weight=\"400\" class=\"mono\">  craft: &quot;AI-assisted&quot;</text><text x=\"19\" y=\"188\" font-size=\"13\" fill=\"#86e5e9\" font-weight=\"400\" class=\"mono\">};</text><path class=\"motion\" d=\"M20 216H90L104 203H160L173 216H276\" fill=\"none\" stroke=\"#86e5e9\" stroke-width=\"1.5\" stroke-dasharray=\"90 260\"/></g><text x=\"643\" y=\"345\" font-size=\"10\" fill=\"#b6b3ce\" font-weight=\"400\" letter-spacing=\"1.6\">INTERFACES</text><text x=\"764\" y=\"345\" font-size=\"10\" fill=\"#b6b3ce\" font-weight=\"400\" letter-spacing=\"1.6\">APIs</text><text x=\"831\" y=\"345\" font-size=\"10\" fill=\"#b6b3ce\" font-weight=\"400\" letter-spacing=\"1.6\">APPLIED AI</text></svg>",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Role strip",
+      "kind": "custom",
+      "description": "Three-role typing cycle with a static reduced-motion fallback.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"66\" viewBox=\"0 0 980 66\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">MERN Stack Developer \u00b7 Software Engineer \u00b7 AI-Assisted Engineering</title><desc id=\"desc\">Custom Pranjhi Singh portfolio artwork. All credential evidence is linked in the README.</desc>\n<defs><linearGradient id=\"surface\" x2=\"1\" y2=\"1\"><stop stop-color=\"#1e1b30\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient><linearGradient id=\"edge\"><stop stop-color=\"#a793e0\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#414257\"/><stop offset=\"1\" stop-color=\"#79bfc8\" stop-opacity=\".6\"/></linearGradient></defs>\n<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}.motion{animation:flow 6s ease-out 1 both}@keyframes flow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.motion{animation:none}.cursor{animation:none}}</style><style>.role{opacity:0}.role0{opacity:1;animation:r0 15s step-end infinite}.role1{animation:r1 15s step-end infinite}.role2{animation:r2 15s step-end infinite}@keyframes r0{0%,33.332%{opacity:1}33.333%,100%{opacity:0}}@keyframes r1{0%,33.332%{opacity:0}33.333%,66.665%{opacity:1}66.666%,100%{opacity:0}}@keyframes r2{0%,66.665%{opacity:0}66.666%,99.999%{opacity:1}100%{opacity:0}}.role text{clip-path:inset(0 0 0 0);animation:typing 5s steps(26,end) infinite}@keyframes typing{0%{clip-path:inset(0 100% 0 0)}40%,92%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}@media(prefers-reduced-motion:reduce){.role,.role text{animation:none!important}.role0{opacity:1}.role1,.role2{opacity:0}}</style>\n<rect x=\".5\" y=\".5\" width=\"979\" height=\"65\" rx=\"18\" fill=\"url(#surface)\" stroke=\"url(#edge)\"/><text x=\"27\" y=\"40.0\" font-size=\"22\" fill=\"#86e5e9\" font-weight=\"700\" class=\"mono\">&gt;</text><g class=\"role role0\"><text x=\"60\" y=\"40.0\" font-size=\"22\" fill=\"#b39aff\" font-weight=\"500\" class=\"mono\">MERN Stack Developer</text></g><g class=\"role role1\"><text x=\"60\" y=\"40.0\" font-size=\"22\" fill=\"#b39aff\" font-weight=\"500\" class=\"mono\">Software Engineer</text></g><g class=\"role role2\"><text x=\"60\" y=\"40.0\" font-size=\"22\" fill=\"#b39aff\" font-weight=\"500\" class=\"mono\">AI-Assisted Engineering</text></g></svg>",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Technical arsenal",
+      "kind": "custom",
+      "description": "Six skill categories with consistent authored glyphs.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"480\" viewBox=\"0 0 980 480\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Technical arsenal: frontend, backend, databases, languages, development tools and AI engineering.</title><desc id=\"desc\">Custom Pranjhi Singh portfolio artwork. All credential evidence is linked in the README.</desc>\n<defs><linearGradient id=\"surface\" x2=\"1\" y2=\"1\"><stop stop-color=\"#1e1b30\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient><linearGradient id=\"edge\"><stop stop-color=\"#a793e0\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#414257\"/><stop offset=\"1\" stop-color=\"#79bfc8\" stop-opacity=\".6\"/></linearGradient></defs>\n<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}.motion{animation:flow 6s ease-out 1 both}@keyframes flow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.motion{animation:none}.cursor{animation:none}}</style>\n<rect x=\".5\" y=\".5\" width=\"979\" height=\"479\" rx=\"18\" fill=\"url(#surface)\" stroke=\"url(#edge)\"/><g transform=\"translate(25 18)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#86e5e9\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"2\" y=\"3\" width=\"26\" height=\"20\" rx=\"3\"/><path d=\"M2 9H28M10 15L7 18L10 21M20 15L23 18L20 21\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >Frontend</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >React.js \u00b7 JavaScript \u00b7 TypeScript</text><text x=\"20\" y=\"109\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >HTML5 \u00b7 CSS3 \u00b7 Ant Design</text></g><g transform=\"translate(505 18)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#b39aff\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"2\" y=\"2\" width=\"26\" height=\"11\" rx=\"3\"/><rect x=\"2\" y=\"18\" width=\"26\" height=\"11\" rx=\"3\"/><path d=\"M7 7H9M7 23H9\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >Backend</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >Node.js \u00b7 Express.js</text><text x=\"20\" y=\"109\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >GraphQL \u00b7 REST APIs</text></g><g transform=\"translate(25 168)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#86e5e9\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"15\" cy=\"6\" rx=\"13\" ry=\"4\"/><path d=\"M2 6V24C2 30 28 30 28 24V6M2 15C2 21 28 21 28 15\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >Databases</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >MongoDB \u00b7 SQL</text></g><g transform=\"translate(505 168)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#b39aff\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 5L1 15L10 25M20 5L29 15L20 25M18 1L12 29\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >Languages</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >JavaScript \u00b7 Java \u00b7 C++</text></g><g transform=\"translate(25 318)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#86e5e9\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M19 3L13 9L21 17L27 11Q30 29 14 27L4 17Q1 1 19 3ZM11 21L2 30\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >Development tools</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >Git \u00b7 GitHub \u00b7 Postman</text><text x=\"20\" y=\"109\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >SonarQube</text></g><g transform=\"translate(505 318)\"><rect width=\"450\" height=\"130\" rx=\"12\" fill=\"#171622\" stroke=\"#343144\"/><g transform=\"translate(19 23)\" fill=\"none\" stroke=\"#b39aff\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M15 1L18 11L29 15L18 19L15 29L12 19L1 15L12 11Z\"/></g><text x=\"65\" y=\"42\" font-size=\"24\" fill=\"#f4f2ff\" font-weight=\"600\" >AI engineering</text><text x=\"20\" y=\"82\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >Claude \u00b7 Claude Code</text><text x=\"20\" y=\"109\" font-size=\"18\" fill=\"#b6b3ce\" font-weight=\"400\" >GitHub Copilot</text></g></svg>",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Credential",
+      "kind": "custom",
+      "description": "Linked evidence presentation; not an official certificate or seal.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"225\" viewBox=\"0 0 980 225\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Claude Certified Architect \u2014 Foundations. Anthropic \u00b7 Issued 15 Aug 2026 \u00b7 Expires 15 Aug 2027. CREDLY VERIFIED</title><desc id=\"desc\">Custom Pranjhi Singh portfolio artwork. All credential evidence is linked in the README.</desc>\n<defs><linearGradient id=\"surface\" x2=\"1\" y2=\"1\"><stop stop-color=\"#1e1b30\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient><linearGradient id=\"edge\"><stop stop-color=\"#a793e0\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#414257\"/><stop offset=\"1\" stop-color=\"#79bfc8\" stop-opacity=\".6\"/></linearGradient></defs>\n<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}.motion{animation:flow 6s ease-out 1 both}@keyframes flow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.motion{animation:none}.cursor{animation:none}}</style>\n<rect x=\".5\" y=\".5\" width=\"979\" height=\"224\" rx=\"18\" fill=\"url(#surface)\" stroke=\"url(#edge)\"/><g transform=\"translate(36 40)\" fill=\"none\" stroke=\"#86e5e9\" stroke-width=\"2.5\" stroke-linejoin=\"round\"><rect width=\"54\" height=\"64\" rx=\"9\"/><path d=\"M15 20H39M15 30H34M15 40H28M35 49L41 55L52 43\"/></g><text x=\"119\" y=\"96\" font-size=\"36\" fill=\"#f4f2ff\" font-weight=\"600\" >Claude Certified Architect</text><text x=\"119\" y=\"134\" font-size=\"30\" fill=\"#b39aff\" font-weight=\"400\" >Foundations</text><text x=\"119\" y=\"186\" font-size=\"19\" fill=\"#b6b3ce\" font-weight=\"400\" >Anthropic \u00b7 Issued 15 Aug 2026 \u00b7 Expires 15 Aug 2027</text><path d=\"M910 40L924 54L910 68M897 54H923\" fill=\"none\" stroke=\"#79718e\" stroke-width=\"1.8\"/></svg>",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "description": "Two-line closing brand statement.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"155\" viewBox=\"0 0 980 155\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Building useful things. Learning what comes next. Pranjhi Singh.</title><desc id=\"desc\">Custom Pranjhi Singh portfolio artwork. All credential evidence is linked in the README.</desc>\n<defs><linearGradient id=\"surface\" x2=\"1\" y2=\"1\"><stop stop-color=\"#1e1b30\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient><linearGradient id=\"edge\"><stop stop-color=\"#a793e0\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#414257\"/><stop offset=\"1\" stop-color=\"#79bfc8\" stop-opacity=\".6\"/></linearGradient></defs>\n<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}.motion{animation:flow 6s ease-out 1 both}@keyframes flow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.motion{animation:none}.cursor{animation:none}}</style>\n<rect x=\".5\" y=\".5\" width=\"979\" height=\"154\" rx=\"18\" fill=\"url(#surface)\" stroke=\"url(#edge)\"/><text x=\"38\" y=\"65\" font-size=\"34\" fill=\"#f4f2ff\" font-weight=\"500\" >Building useful things.</text><text x=\"38\" y=\"106\" font-size=\"24\" fill=\"#b39aff\" font-weight=\"400\" >Learning what comes next.</text><text x=\"793\" y=\"108\" font-size=\"14\" fill=\"#b6b3ce\" font-weight=\"400\" class=\"mono\">PRANJHI.EXE</text></svg>",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    }
+  ],
+  "narrative": {
+    "northStar": "PRANJHI.EXE \u2014 Building Beyond Code",
+    "overview": "Midnight graphite artwork, electric violet, soft cyan and lavender establish an engineering workspace. Custom geometric lettering and a terminal illustration introduce the identity; real application screenshots and credential evidence supply the substance.\n\nGitHub owns the surrounding page. Markdown headings, links, disclosures, code spans and body typography retain GitHub's native styling in either theme. This repository supplies images, not a custom page stylesheet or JavaScript application.",
+    "keyCharacteristics": [
+      "Authored vector wordmark and terminal illustration.",
+      "Responsive desktop and mobile artwork.",
+      "Real screenshots, linked evidence and restrained motion.",
+      "Native Markdown navigation and readable factual copy."
+    ],
+    "rules": [
+      {
+        "name": "The Native Host Rule",
+        "body": "Artwork may carry its own dark canvas; it must not imply control over GitHub's background, link colors or typography.",
+        "section": "colors"
+      },
+      {
+        "name": "The Evidence Rule",
+        "body": "Presentation graphics must link to authentic evidence where available; no seal or card represents a credential beyond the underlying source.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do preserve real project screenshots and the distinction between public source and technical notes.",
+      "Do regenerate artwork from its Python source and retain mobile variants.",
+      "Do keep links, section headings and factual descriptions in native Markdown.",
+      "Do retain the latest successful activity snapshot when refresh fails."
+    ],
+    "donts": [
+      "Don't add custom README CSS, JavaScript or external font dependencies.",
+      "Don't turn language byte shares into proficiency or invent activity, metrics or credentials.",
+      "Don't add decorative labels above credential titles or portray professional recognition as GitHub-awarded badges."
+    ]
+  }
+}

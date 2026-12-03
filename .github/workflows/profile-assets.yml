@@ -29,7 +29,7 @@ jobs:
         with:
           ref: main
 
-      - name: Generate statistics, streaks, and contribution graph
+      - name: Generate statistics, languages, streaks, and contribution graph
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_activity.py
@@ -40,7 +40,7 @@ jobs:
           github_user_name: Pranjhi
           outputs: |
             assets/snake.svg?color_snake=%2329a78e&color_dots=%23e1ebe7,%23b8e1d6,%2376c6b1,%233f9c85,%23126b60
-            assets/snake-dark.svg?palette=github-dark&color_snake=%236bd4c5&color_dots=%2320313c,%23174f49,%2322796b,%233aab95,%236bd4c5
+            assets/snake-dark.svg?palette=github-dark&color_snake=%2386e5e9&color_dots=%23232333,%2337304d,%2359457e,%238563b9,%23b39aff
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats*.svg assets/streak*.svg assets/activity*.svg assets/snake*.svg
+          git add assets/languages*.svg assets/stats*.svg assets/streak*.svg assets/activity*.svg assets/snake*.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile visuals [skip ci]"
             git push origin HEAD:main

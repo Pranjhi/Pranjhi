@@ -1,56 +1,41 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/universe/hero-mobile.svg" />
+  <img src="assets/universe/hero.svg" width="100%" alt="PRANJHI.EXE — Building Beyond Code. Pranjhi Singh. Turning complex problems into elegant digital experiences. 3+ years of software engineering." />
+</picture>
+
 <p align="center">
-  <img src="assets/header.svg" alt="Pranjhi Singh — MERN Stack Developer. AI-assisted development with Claude and GitHub Copilot." width="100%" />
+  <strong>Software Engineer · MERN Stack Developer · AI-Assisted Engineering</strong>
+</p>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/universe/typing-mobile.svg" />
+  <img src="assets/universe/typing.svg" width="100%" alt="MERN Stack Developer · Software Engineer · AI-Assisted Engineering" />
+</picture>
+
+<p align="center">
+  <a href="#about">About</a> &nbsp; / &nbsp;
+  <a href="#projects">Projects</a> &nbsp; / &nbsp;
+  <a href="#technical-arsenal">Tech Stack</a> &nbsp; / &nbsp;
+  <a href="#achievements">Achievements</a> &nbsp; / &nbsp;
+  <a href="#certifications">Certifications</a> &nbsp; / &nbsp;
+  <a href="#contact">Contact</a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
-    <img src="assets/intro.svg" alt="MERN engineering. AI-assisted development." width="620" />
-  </picture>
+  <a href="https://www.linkedin.com/in/pranjhi-singh/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="mailto:pranjhisingh2208@gmail.com">Email ↗</a> &nbsp;·&nbsp;
+  <a href="https://pranjhi-portfolio.vercel.app">Portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.credly.com/users/pranjhi-singh">Credly ↗</a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pranjhi-singh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-176B60?style=flat-square" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:pranjhisingh2208@gmail.com"><img src="https://img.shields.io/badge/Email-Let%E2%80%99s_talk-176B60?style=flat-square" alt="Email Pranjhi" /></a>
-  <a href="https://github.com/Pranjhi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-243B45?style=flat-square&logo=github&logoColor=white" alt="Explore my repositories" /></a>
-</p>
+## About
 
-<p align="center">
-  <strong>3+ years of experience</strong> &nbsp;·&nbsp; <strong>Successive Digital</strong> &nbsp;·&nbsp; <strong>Claude Certified Architect – Foundations</strong>
-</p>
+I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ years of experience** building enterprise applications across React, Node.js, Express.js, and MongoDB. I connect interfaces to GraphQL and REST APIs and use Claude, Claude Code, and GitHub Copilot to support thoughtful, maintainable engineering.
 
-## About me
+My interests sit at the intersection of **system design, software architecture, and AI engineering**. I use AI to explore and implement ideas, then review the code against the problem it needs to solve.
 
-I'm Pranjhi, a Software Engineer and MERN Stack Developer with 3+ years of experience building enterprise applications at Successive Digital. I work across React, Node.js, Express, MongoDB, and GraphQL and REST APIs, combining full-stack development with AI-assisted engineering.
-
-I use Claude and GitHub Copilot to support implementation, debugging, and learning. My foundation is practical software engineering: understanding the problem, reviewing the code, and delivering maintainable application workflows.
-
-**My focus:** full-stack applications, API integration, and thoughtful use of AI in development.
-
-**AI credential:** Claude Certified Architect – Foundations · Anthropic, 2026.
-
-## Achievements & recognition
-
-- **Star Performer Award · Successive Digital · March 2026**  
-  Recognised for consistent excellence and contributions to the organisation.
-- **350+ coding problems solved**  
-  Continued practice in data structures, algorithms, and problem solving.
-- **[LeetCode 100 Days Badge · 2023](assets/leetcode-100-days.jpeg)**  
-  Earned for solving problems on 100+ days during 2023.
-- **[CODEKAZE 2023 · Round 2 · All India Rank 4574](assets/codekaze-2023.jpeg)**  
-  Coding Ninjas, June 2023.
-
-## AI in my development workflow
-
-**Claude & GitHub Copilot** support my day-to-day engineering across the MERN stack.
-
-- **Implementation:** use AI assistance while developing application logic and API-connected interfaces.
-- **Debugging & learning:** use Claude and Copilot to explore approaches, understand unfamiliar code, and investigate issues.
-- **Code review:** review generated suggestions against the requirements and the surrounding code before adopting them.
-
-My AI learning includes **Claude Certified Architect – Foundations**, **Claude Code in Action**, and **Claude Code 101**. [See credentials ↓](#certifications)
-
-## Experience & journey
+<details>
+<summary><strong>Experience & career journey</strong></summary>
 
 ### Successive Digital · Associate Engineer
 
@@ -61,144 +46,163 @@ My AI learning includes **Claude Certified Architect – Foundations**, **Claude
 - Debug application issues, contribute to core technology upgrades, and support production releases.
 - Collaborate with engineering and product teams, using Git and SonarQube to support code quality.
 
-**Career journey**  
-B.Tech in Information Technology, 2020–2024 → professional full-stack development since 2023 → GraphQL and Claude certifications.
+**B.Tech in Information Technology · 2020–2024** → professional full-stack development since 2023 → GraphQL and Claude certifications.
 
-## Selected projects
+</details>
 
-Interfaces, full-stack applications, and experiments in interaction. Select a cover to explore the work.
+## Projects
 
-<sub>All project covers below are real captures of the running applications.</sub>
+Five different ways to make software feel more useful, expressive, and considered. **These are real screenshots of the running applications.**
 
-<a href="projects/cursor-tracking-portfolio.md"><img src="assets/projects/cursor-portfolio-real.jpg" width="100%" alt="Cursor-Tracking Portfolio — actual application screenshot" /></a>
+### Cursor-Tracking Portfolio
 
-### [Cursor-Tracking Portfolio](projects/cursor-tracking-portfolio.md)
+<a href="https://pranjhi-portfolio.vercel.app"><img src="assets/projects/cursor-portfolio-real.jpg" width="100%" alt="Cursor-Tracking Portfolio — actual landing page with Pranjhi’s portrait and editorial typography" /></a>
 
-**A personal portfolio with a portrait that follows your cursor.** Uses canvas rendering and preloaded portrait frames to respond to pointer movement, with a neutral resting pose, reduced-motion support, and a static portrait fallback for touch devices. The surrounding portfolio presents my work, credentials, and career through an animated interface.
+A personal portfolio with a portrait that responds to your cursor. Canvas rendering and preloaded portrait frames bring the interaction to life, with reduced-motion support and a static portrait fallback for touch devices.
 
 `React` `TypeScript` `Canvas 2D` `Pointer Events` `GSAP` `Vite`
 
-[Live portfolio →](https://pranjhi-portfolio.vercel.app) · [Project overview](projects/cursor-tracking-portfolio.md)
+[Live portfolio ↗](https://pranjhi-portfolio.vercel.app) &nbsp;·&nbsp; [Technical overview on GitHub](projects/cursor-tracking-portfolio.md)
 
-<a href="projects/spider-buddy.md"><img src="assets/projects/spider-buddy-real.jpg" width="100%" alt="Spider Buddy — actual application screenshot" /></a>
+### Spider Buddy
 
-### [Spider Buddy](projects/spider-buddy.md)
+<a href="https://spider-buddy.vercel.app"><img src="assets/projects/spider-buddy-real.jpg" width="100%" alt="Spider Buddy — actual browser preview of the desktop reminder companion" /></a>
 
-**A desktop reminder companion with a character-driven entrance.** An Electron application combining a rigged Three.js character, procedural web effects, and reminder cards with Join, Snooze, and Dismiss actions. Includes reminder scheduling, a system tray, motion controls, and separate native overlay windows.
+A desktop reminder companion with a character-driven entrance. Electron combines a rigged Three.js character, procedural web effects, scheduling, tray controls, and Join, Snooze, and Dismiss actions. The live link opens its browser preview; native overlays run in the desktop app.
 
 `Electron` `React` `TypeScript` `Three.js` `WebGL` `Vite`
 
-[Live web preview →](https://spider-buddy.vercel.app) · [Project overview](projects/spider-buddy.md)
+[Live browser preview ↗](https://spider-buddy.vercel.app) &nbsp;·&nbsp; [Technical overview on GitHub](projects/spider-buddy.md)
 
+<sub>The portfolio and Spider Buddy have public project notes above; public application-source repositories have not been published.</sub>
 
-<a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/projects/mobile-vista-real.jpg" width="100%" alt="Mobile Vista — actual application screenshot" /></a>
+### Mobile Vista
 
-### [Mobile Vista](https://github.com/Pranjhi/mobile-viesta-by-mern)
+<a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" width="100%" alt="Mobile Vista — actual device catalog with filters, product imagery, and comparison controls" /></a>
 
-**A considered device catalog with a MERN foundation.** Search and filter the original sample collection, save a shortlist, compare up to three devices, and export filtered results. The local API uses Express and MongoDB; the public demo is an explicitly labelled sample catalog. Existing management workflows remain in the source.
+A considered device catalog with a MERN foundation. Search, filter, save a shortlist, compare up to three devices, and export the collection. The local API uses Express and MongoDB; the public demo uses the explicitly labelled original sample catalog. Existing management workflows remain in the source.
 
 `React` `Ant Design` `Node.js` `Express` `MongoDB` `TypeScript` `JWT`
 
-[Live sample catalog →](https://mobile-vista-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/mobile-viesta-by-mern)
+[Live sample catalog ↗](https://mobile-vista-pranjhi.vercel.app) &nbsp;·&nbsp; [GitHub repository](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
-<a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/projects/kanban-board-real.jpg" width="100%" alt="Kanban Board — actual application screenshot" /></a>
+### Tandem / Kanban Board
 
-### [Kanban Board](https://github.com/Pranjhi/Kanban-Board)
+<a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" width="100%" alt="Tandem — actual task workspace with grouped board columns and editable task cards" /></a>
 
-**Tandem — a focused task workspace.** A React board with drag-and-drop, editable tasks, local persistence, light and dark themes, a due-date timeline, workload insights, and an explicitly labelled rule-based assistant demo. Retains the original ticket API integration.
+A focused task workspace with drag-and-drop, editable tasks, local persistence, light and dark themes, a due-date timeline, and workload insights. Includes the original ticket API integration and an explicitly labelled rule-based assistant demo.
 
 `React` `JavaScript` `CSS` `REST API`
 
-[Live workspace →](https://tandem-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/Kanban-Board)
+[Live workspace ↗](https://tandem-pranjhi.vercel.app) &nbsp;·&nbsp; [GitHub repository](https://github.com/Pranjhi/Kanban-Board)
 
-<a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/projects/video-discovery-real.jpg" width="100%" alt="Frame — actual application screenshot" /></a>
+### Frame / YouTube Clone
 
-### [Frame — Video Discovery](https://github.com/Pranjhi/My-YouTube-Clone)
+<a href="https://frame-pranjhi.vercel.app"><img src="assets/projects/video-discovery-real.jpg" width="100%" alt="Frame — actual video discovery page with a featured film, real YouTube thumbnails, and a personal library" /></a>
 
-**A quieter space for finding a good watch.** An editorial React interface with verified YouTube videos, real embedded playback, search and category filters, plus browser-local watch-later, likes and recently opened history. Uses a curated collection, with no invented engagement statistics.
+A quieter space for finding a good watch. An editorial React interface with verified YouTube videos, real embedded playback, curated search and category filters, plus browser-local watch later, likes, and recently opened history. No invented engagement statistics.
 
 `React` `JavaScript` `YouTube Embed` `Local Storage` `Lucide`
 
-[Live video space →](https://frame-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/My-YouTube-Clone)
+[Live video space ↗](https://frame-pranjhi.vercel.app) &nbsp;·&nbsp; [GitHub repository](https://github.com/Pranjhi/My-YouTube-Clone)
 
-## Technical toolkit
+## Technical Arsenal
 
-**Frontend**
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/universe/arsenal-mobile.svg" />
+  <img src="assets/universe/arsenal.svg" width="100%" alt="Frontend: React, JavaScript, TypeScript, HTML5, CSS3, Ant Design. Backend: Node.js, Express, GraphQL, REST APIs. Databases: MongoDB, SQL. Languages: JavaScript, Java, C++. Tools: Git, GitHub, Postman, SonarQube. AI: Claude, Claude Code, GitHub Copilot." />
+</picture>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-243B45?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-243B45?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-243B45?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-243B45?style=flat-square)
-![Ant Design](https://img.shields.io/badge/Ant_Design-243B45?style=flat-square&logo=antdesign&logoColor=69B1FF)
+<details>
+<summary>Read the complete stack</summary>
 
-**Backend & APIs**
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | React.js · JavaScript · TypeScript · HTML5 · CSS3 · Ant Design |
+| Backend & APIs | Node.js · Express.js · GraphQL · REST APIs |
+| Databases | MongoDB · SQL |
+| Languages | JavaScript · Java · C++ |
+| Development & quality | Git · GitHub · Postman · SonarQube |
+| AI-assisted engineering | Claude · Claude Code · GitHub Copilot |
+| Engineering foundations | Spring Boot · DSA · Object-Oriented Programming · DBMS |
 
-![Node.js](https://img.shields.io/badge/Node.js-243B45?style=flat-square&logo=nodedotjs&logoColor=83CD29)
-![Express.js](https://img.shields.io/badge/Express.js-243B45?style=flat-square&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-243B45?style=flat-square&logo=graphql&logoColor=F472C8)
-![REST APIs](https://img.shields.io/badge/REST_APIs-243B45?style=flat-square)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-243B45?style=flat-square&logo=mongodb&logoColor=69C56D)
-![SQL](https://img.shields.io/badge/SQL-243B45?style=flat-square)
-
-**Development & quality**
-
-![Git](https://img.shields.io/badge/Git-243B45?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-243B45?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-243B45?style=flat-square&logo=postman&logoColor=FF6C37)
-![SonarQube](https://img.shields.io/badge/SonarQube-243B45?style=flat-square&logo=sonarqube&logoColor=7BC6E8)
-
-**AI tools & development workflow**
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-176B60?style=flat-square&logo=githubcopilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-176B60?style=flat-square&logo=claude&logoColor=white)
-
-**Engineering foundation:** Java · Spring Boot · C++ · Data Structures & Algorithms · Object-Oriented Programming · DBMS
+</details>
 
 ## Certifications
 
-| Credential | Issuer | Year |
-| :--- | :--- | :--- |
-| **Claude Certified Architect – Foundations** | Anthropic | 2026 |
-| [Graph Developer – Associate](assets/apollo-graphql.jpeg) | Apollo GraphQL | 2024 |
-| [Claude Code in Action](assets/claude-code-in-action.jpeg) | Anthropic | 2026 |
-| [Claude Code 101](assets/claude-code-101.jpeg) | Anthropic | 2026 |
+<a href="https://www.credly.com/badges/f556d119-cb38-40d8-8946-9607abce8185"><picture><source media="(max-width: 600px)" srcset="assets/universe/architect-mobile.svg" /><img src="assets/universe/architect.svg" width="100%" alt="Claude Certified Architect – Foundations. Anthropic. Issued 15 August 2026, expires 15 August 2027. Verified on Credly." /></picture></a>
 
-## GitHub activity
+[Verify Claude Certified Architect – Foundations on Credly ↗](https://www.credly.com/badges/f556d119-cb38-40d8-8946-9607abce8185)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats.svg" alt="Public GitHub repository statistics; update date appears on the card" width="440" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg" />
-  <img src="assets/streak.svg" alt="Current and longest contribution streaks within the displayed calendar window" width="440" />
-</picture>
+<a href="assets/claude-code-in-action.jpeg"><picture><source media="(max-width: 600px)" srcset="assets/universe/claude-action-mobile.svg" /><img src="assets/universe/claude-action.svg" width="100%" alt="Claude Code in Action — Anthropic course completion, 2026" /></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
-  <img src="assets/activity.svg" alt="My GitHub contribution calendar for the past year" width="100%" />
-</picture>
+[View Claude Code in Action certificate](assets/claude-code-in-action.jpeg)
 
-<sub>Public GitHub activity · refreshed daily. Streaks cover the displayed calendar window.</sub>
+<a href="assets/claude-code-101.jpeg"><picture><source media="(max-width: 600px)" srcset="assets/universe/claude-101-mobile.svg" /><img src="assets/universe/claude-101.svg" width="100%" alt="Claude Code 101 — Anthropic course completion, 2026" /></picture></a>
+
+[View Claude Code 101 certificate](assets/claude-code-101.jpeg)
+
+<a href="assets/apollo-graphql.jpeg"><picture><source media="(max-width: 600px)" srcset="assets/universe/apollo-mobile.svg" /><img src="assets/universe/apollo.svg" width="100%" alt="Apollo GraphQL — Graph Developer – Associate. Issued 14 February 2024, no expiry." /></picture></a>
+
+[View Apollo GraphQL · Graph Developer – Associate certificate](assets/apollo-graphql.jpeg)
 
 <details>
-  <summary>Watch my contribution snake</summary>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <img src="assets/snake.svg" alt="Animated snake moving through my GitHub contribution calendar" width="100%" />
-  </picture>
+<summary><strong>More learning in my Credly wallet</strong></summary>
+
+- MongoDB Aggregation Fundamentals · MongoDB · September 2026.
+- MongoDB Indexing Design Fundamentals · MongoDB · September 2026.
+- MongoDB Query Optimization Techniques · MongoDB · September 2026.
+- Cloud Technical Series · Explore Google Cloud · August 2026.
+- Cloud Technical Series October 2026: Gemini at Work · Explore Google Cloud · November 2026.
+
+[Open my public Credly wallet ↗](https://www.credly.com/users/pranjhi-singh)
+
 </details>
 
----
+## Achievements
 
-<p align="center">
-  <strong>Building useful software. Bringing AI into the workflow.</strong><br />
-  <a href="https://www.linkedin.com/in/pranjhi-singh/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:pranjhisingh2208@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Pranjhi?tab=repositories">GitHub</a>
-</p>
+<picture><source media="(max-width: 600px)" srcset="assets/universe/star-performer-mobile.svg" /><img src="assets/universe/star-performer.svg" width="100%" alt="Star Performer Award — Successive Digital, March 2026" /></picture>
 
+**Star Performer Award · Successive Digital · March 2026.** Recognised for consistent excellence and contributions to the organisation.
+
+<a href="assets/codekaze-2023.jpeg"><picture><source media="(max-width: 600px)" srcset="assets/universe/codekaze-mobile.svg" /><img src="assets/universe/codekaze.svg" width="100%" alt="CODEKAZE 2023 — Round 2, All India Rank 4574. Coding Ninjas, June 2023." /></picture></a>
+
+[View CODEKAZE 2023 · Round 2 certificate](assets/codekaze-2023.jpeg)
+
+<picture><source media="(max-width: 600px)" srcset="assets/universe/problem-solving-mobile.svg" /><img src="assets/universe/problem-solving.svg" width="100%" alt="350+ coding problems solved — continued practice in data structures, algorithms, and problem solving" /></picture>
+
+**350+ coding problems solved.** Continued practice in data structures, algorithms, and problem solving.
+
+[LeetCode 100 Days Badge · 2023](assets/leetcode-100-days.jpeg) — solving problems on 100+ days during 2023.
+
+## GitHub Activity
+
+<img src="assets/stats-dark.svg" width="440" alt="Public GitHub repository statistics. Actual values and update date are printed on the card." />
+<img src="assets/streak-dark.svg" width="440" alt="Current and longest contribution streaks within the displayed calendar window." />
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/languages-mobile-dark.svg" />
+  <img src="assets/languages-dark.svg" width="100%" alt="Most-used languages by bytes across my public, non-fork GitHub repositories; this describes repository code, not proficiency." />
+</picture>
+
+<img src="assets/activity-dark.svg" width="100%" alt="My actual GitHub contribution calendar for the past year." />
+
+<sub>Generated from GitHub data and stored in this repository. Daily refresh; the latest successful snapshot stays visible if an API is unavailable. Language shares describe public repository code, not skill levels. Streaks cover the displayed calendar window.</sub>
+
+<details>
+<summary>Contribution snake · follow the trail</summary>
+<br />
+<img src="assets/snake-dark.svg" width="100%" alt="Animated snake moving through my actual GitHub contribution calendar" />
+</details>
+
+## Beyond the Terminal
+
+> I believe great software is built through curiosity, consistency, thoughtful engineering, and continuous learning.
+
+## Contact
+
+Building something useful or exchanging engineering ideas? Find me here:
+
+[LinkedIn](https://www.linkedin.com/in/pranjhi-singh/) &nbsp;·&nbsp; [Email](mailto:pranjhisingh2208@gmail.com) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/pranjhi-singh) &nbsp;·&nbsp; [Portfolio](https://pranjhi-portfolio.vercel.app) &nbsp;·&nbsp; [GitHub repositories](https://github.com/Pranjhi?tab=repositories)
+
+<img src="assets/universe/footer.svg" width="100%" alt="Building useful things. Learning what comes next. PRANJHI.EXE." />

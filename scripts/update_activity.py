@@ -42,6 +42,11 @@ def fetch():
         repos.extend(r for r in batch if not r["private"])
         if len(batch) < 100:
             break
+    languages = {}
+    for repo in repos:
+        if not repo.get("fork"):
+            for language, byte_count in api(f'repos/{repo["full_name"]}/languages').items():
+                languages[language] = languages.get(language, 0) + byte_count
     result = api("graphql", {
         "query": """query($login: String!) {
           user(login: $login) { contributionsCollection {
@@ -55,7 +60,7 @@ def fetch():
         raise RuntimeError("GitHub contribution API failed; previous SVGs preserved")
     calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
     days = [d for week in calendar["weeks"] for d in week["contributionDays"]]
-    return {"repos": repos, "days": days, "updated": dt.datetime.now(dt.timezone.utc).date().isoformat()}
+    return {"repos": repos, "languages": languages, "days": days, "updated": dt.datetime.now(dt.timezone.utc).date().isoformat()}
 
 
 def streaks(days):
@@ -81,15 +86,51 @@ def streaks(days):
 
 
 def svg(width, height, title, body, dark):
-    bg, fg, muted, border = ("#0d1720", "#eef5f4", "#a6b7bf", "#263a44") if dark else ("#f7faf9", "#172e36", "#526a72", "#d5e3df")
+    bg, fg, muted, border = ("#101019", "#f4f2ff", "#b6b3ce", "#363348") if dark else ("#faf9ff", "#282136", "#625a76", "#ddd8e9")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(title, quote=True)}">
-<title>{html.escape(title)}</title><style>text{{font-family:Arial,Helvetica,sans-serif;fill:{fg}}}.muted{{fill:{muted};font-size:12px}}.value{{fill:{'#6bd4c5' if dark else '#126b60'};font-size:30px;font-weight:700}}</style>
+<title>{html.escape(title)}</title><style>text{{font-family:Arial,Helvetica,sans-serif;fill:{fg}}}.muted{{fill:{muted};font-size:12px}}.value{{fill:{'#b39aff' if dark else '#6c4dba'};font-size:30px;font-weight:700}}</style>
 <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="12" fill="{bg}" stroke="{border}"/>{body}</svg>'''
 
 
 def text(x, y, value, cls="", size=None):
     extra = f' font-size="{size}"' if size else ""
     return f'<text x="{x}" y="{y}" class="{cls}"{extra}>{html.escape(str(value))}</text>'
+
+
+def language_shares(languages, limit=5):
+    """Actual repository byte shares; never use these as proficiency percentages."""
+    if any(not isinstance(value, int) or value < 0 for value in languages.values()):
+        raise ValueError("Language counts must be non-negative integer bytes")
+    ranked = sorted(((key, value) for key, value in languages.items() if value), key=lambda item: (-item[1], item[0]))
+    total = sum(value for _, value in ranked)
+    if not total:
+        return []
+    visible = ranked[:limit]
+    if len(ranked) > limit:
+        visible.append(("Other", sum(value for _, value in ranked[limit:])))
+    return [(name, byte_count / total * 100) for name, byte_count in visible]
+
+
+def language_card(languages, footer, dark, mobile=False):
+    shares = language_shares(languages)
+    width, height = (600, 440) if mobile else (900, 218)
+    body = text(24, 35, "MOST-USED LANGUAGES", size=16)
+    body += text(24, 62, "Public non-fork repositories · GitHub language bytes", "muted")
+    colors = ["#b39aff", "#86e5e9", "#dfb4ed", "#a9b4f8", "#e7c395", "#a6b5ad"] if dark else ["#6c4dba", "#207379", "#a35db5", "#5268bd", "#8b652f", "#557263"]
+    if not shares:
+        body += text(24, 110, "Language breakdown unavailable · last successful data is retained", "muted")
+    else:
+        cursor = 24
+        for index, (name, share) in enumerate(shares):
+            segment = (width - 48) * share / 100
+            body += f'<rect x="{cursor:.3f}" y="83" width="{segment:.3f}" height="13" fill="{colors[index]}"><title>{html.escape(name)}: {share:.1f}% of language bytes</title></rect>'
+            cursor += segment
+            x = 24 if mobile else 24 + (index % 3) * 285
+            y = 135 + index * 44 if mobile else 133 + (index // 3) * 36
+            body += f'<circle cx="{x+5}" cy="{y-6}" r="4" fill="{colors[index]}"/>'
+            body += text(x+20, y, f"{name}  {share:.1f}%", size=22 if mobile else 16)
+    body += text(24, height-18, footer + " · Code distribution, not proficiency", "muted")
+    return svg(width, height, "Most-used languages by public repository code bytes. " + footer, body, dark)
 
 
 def render(data):
@@ -108,6 +149,7 @@ def render(data):
     current, longest = streaks(days)
     contributions = sum(d["contributionCount"] for d in days)
     footer = f'Updated {data["updated"]} UTC'
+    language_shares(data.get("languages", {}))
     output = {}
     for dark in (False, True):
         suffix = "-dark" if dark else ""
@@ -115,6 +157,8 @@ def render(data):
         for x, (value, label) in zip((24, 163, 302), values):
             body += text(x, 87, value, "value") + text(x, 112, label, "muted")
         body += text(24, 149, footer, "muted")
+        output[f"languages{suffix}.svg"] = language_card(data.get("languages", {}), footer, dark)
+        output[f"languages-mobile{suffix}.svg"] = language_card(data.get("languages", {}), footer, dark, mobile=True)
         output[f"stats{suffix}.svg"] = svg(440, 170, f"{LOGIN}: {len(repos)} public repositories; stars and forks of non-fork repositories. {footer}", body, dark)
         body = text(24, 33, "CONTRIBUTION STREAKS", size=13)
         for x, value, label in ((24, current, "Current days"), (163, longest, "Longest days"), (302, contributions, "Contributions")):
@@ -124,7 +168,7 @@ def render(data):
         body = text(24, 32, "A YEAR OF CONTRIBUTIONS", size=13) + text(24, 55, f"{contributions} contributions · {days[0]['date']} — {days[-1]['date']}", "muted")
         start = dt.date.fromisoformat(days[0]["date"])
         start -= dt.timedelta(days=(start.weekday() + 1) % 7)
-        colors = ["#20313c", "#174f49", "#22796b", "#3aab95", "#6bd4c5"] if dark else ["#e1ebe7", "#b8e1d6", "#76c6b1", "#3f9c85", "#126b60"]
+        colors = ["#232333", "#37304d", "#59457e", "#8563b9", "#b39aff"] if dark else ["#eeeaf6", "#d7c9ee", "#b99cd9", "#8c6cb9", "#6c4dba"]
         for day in days:
             offset = (dt.date.fromisoformat(day["date"]) - start).days
             count = day["contributionCount"]
