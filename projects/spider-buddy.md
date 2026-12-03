@@ -16,6 +16,6 @@ Electron hosts separate dashboard, character, web, and card windows. Three.js re
 
 ## Availability
 
-This overview reflects my local project source. The application requires a graphical desktop; a browser preview cannot reproduce the native overlays or reminder scheduler. A public repository and downloadable release have not yet been confirmed. Character-asset redistribution rights should be reviewed before publishing those assets.
+This overview reflects my local project source. The application requires a graphical desktop; a browser preview cannot reproduce the native overlays or reminder scheduler. [Open the deployed web preview](https://spider-buddy.vercel.app). A public source repository and downloadable desktop release have not yet been confirmed. Character-asset redistribution rights should be reviewed before publishing those assets.
 
 [Request a walkthrough](mailto:pranjhisingh2208@gmail.com?subject=Spider%20Buddy%20walkthrough) · [Back to profile](../README.md)

@@ -68,9 +68,9 @@ B.Tech in Information Technology, 2020–2024 → professional full-stack develo
 
 Interfaces, full-stack applications, and experiments in interaction. Select a cover to explore the work.
 
-<sub>Custom project illustrations · project details and availability are documented in the linked overviews.</sub>
+<sub>Portfolio, Spider Buddy, and Tandem show real application captures. Mobile Vista and Video Discovery use illustrated covers.</sub>
 
-<a href="projects/cursor-tracking-portfolio.md"><img src="assets/projects/cursor-portfolio.svg" width="100%" alt="Cursor-Tracking Portfolio — illustrated project cover" /></a>
+<a href="projects/cursor-tracking-portfolio.md"><img src="assets/projects/cursor-portfolio-real.jpg" width="100%" alt="Cursor-Tracking Portfolio — actual application screenshot" /></a>
 
 ### [Cursor-Tracking Portfolio](projects/cursor-tracking-portfolio.md)
 
@@ -78,9 +78,9 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
 
 `React` `TypeScript` `Canvas 2D` `Pointer Events` `GSAP` `Vite`
 
-[Read the project overview →](projects/cursor-tracking-portfolio.md)
+[Live portfolio →](https://pranjhi-portfolio.vercel.app) · [Project overview](projects/cursor-tracking-portfolio.md)
 
-<a href="projects/spider-buddy.md"><img src="assets/projects/spider-buddy.svg" width="100%" alt="Spider Buddy — illustrated project cover" /></a>
+<a href="projects/spider-buddy.md"><img src="assets/projects/spider-buddy-real.jpg" width="100%" alt="Spider Buddy — actual application screenshot" /></a>
 
 ### [Spider Buddy](projects/spider-buddy.md)
 
@@ -88,7 +88,7 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
 
 `Electron` `React` `TypeScript` `Three.js` `WebGL` `Vite`
 
-[Read the project overview →](projects/spider-buddy.md)
+[Live web preview →](https://spider-buddy.vercel.app) · [Project overview](projects/spider-buddy.md)
 
 
 <a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/projects/mobile-vista.svg" width="100%" alt="Mobile Vista — illustrated project cover" /></a>
@@ -101,15 +101,15 @@ Interfaces, full-stack applications, and experiments in interaction. Select a co
 
 [Explore repository →](https://github.com/Pranjhi/mobile-viesta-by-mern)
 
-<a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/projects/kanban-board.svg" width="100%" alt="Kanban Board — illustrated project cover" /></a>
+<a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/projects/kanban-board-real.jpg" width="100%" alt="Kanban Board — actual application screenshot" /></a>
 
 ### [Kanban Board](https://github.com/Pranjhi/Kanban-Board)
 
-**An API-driven ticket board with configurable views.** A React interface that fetches ticket data and exposes grouping controls for user, status, and priority, alongside ordering controls for priority and title.
+**Tandem — a focused task workspace.** A React board with drag-and-drop, editable tasks, local persistence, light and dark themes, a due-date timeline, workload insights, and an explicitly labelled rule-based assistant demo. Retains the original ticket API integration.
 
 `React` `JavaScript` `CSS` `REST API`
 
-[Explore repository →](https://github.com/Pranjhi/Kanban-Board)
+[Live workspace →](https://tandem-pranjhi.vercel.app) · [Explore repository](https://github.com/Pranjhi/Kanban-Board)
 
 <a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/projects/video-discovery.svg" width="100%" alt="YouTube Clone — illustrated project cover" /></a>
 
