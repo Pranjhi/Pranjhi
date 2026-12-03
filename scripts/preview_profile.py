@@ -16,7 +16,7 @@ class Preview(SimpleHTTPRequestHandler):
    # Python Markdown leaves h2/h3 IDs to GitHub; mirror its simple heading anchors for this README.
    body=re.sub(r'<h([23])>(.*?)</h\1>',lambda m:f'<h{m[1]} id="'+re.sub(r'[^\w\- ]','',re.sub('<[^>]+>','',m[2])).lower().replace(' ','-')+'">'+m[2]+f'</h{m[1]}>',body)
    light=self.path.startswith('/light');style=STYLE+(LIGHT if light else '')
-   page=f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PRANJHI.EXE · README preview</title><style>{style}</style><div class="preview-note">Local GitHub-style preview · <a href="/">Dark</a> / <a href="/light">Light</a> · GitHub controls the final Markdown styling.</div><article class="markdown-body">{body}</article></html>'
+   page=f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pranjhi Singh · README preview</title><style>{style}</style><div class="preview-note">Local GitHub-style preview · <a href="/">Dark</a> / <a href="/light">Light</a> · GitHub controls the final Markdown styling.</div><article class="markdown-body">{body}</article></html>'
    data=page.encode();self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   elif self.path.startswith(('/assets/','/projects/')):super().do_GET()
   else:self.send_error(404)
