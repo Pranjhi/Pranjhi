@@ -2,7 +2,12 @@
 
 **Software Engineer at Successive Digital** · MERN stack · AI-assisted engineering
 
-[Explore my portfolio ↗](https://pranjhi-portfolio.vercel.app) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/pranjhi-singh/) &nbsp; / &nbsp; [Email](mailto:pranjhisingh2208@gmail.com) &nbsp; / &nbsp; [Credly](https://www.credly.com/users/pranjhi-singh)
+<p>
+  <a href="https://pranjhi-portfolio.vercel.app"><img src="assets/profile/nav-portfolio.svg" width="168" height="56" alt="Portfolio — explore my work ↗" /></a>
+  <a href="https://www.linkedin.com/in/pranjhi-singh/"><img src="assets/profile/nav-linkedin.svg" width="128" height="56" alt="LinkedIn — view my profile" /></a>
+  <a href="https://www.credly.com/users/pranjhi-singh"><img src="assets/profile/nav-credly.svg" width="122" height="56" alt="Credly — view my credentials" /></a>
+  <a href="mailto:pranjhisingh2208@gmail.com"><img src="assets/profile/nav-contact.svg" width="132" height="56" alt="Contact — email Pranjhi" /></a>
+</p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile/intro-mobile.svg" />

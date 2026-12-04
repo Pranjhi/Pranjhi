@@ -80,7 +80,7 @@ components:
 
 **Creative North Star: "A personal engineering notebook"**
 
-Pranjhi's name, role and contact links lead as left-aligned native text. Midnight Violet artwork frames her original motto, “Building useful things. Learning what comes next.” A six-cell project table pairs real screenshots with selectable descriptions and evidence links.
+Pranjhi's name and role lead as left-aligned native text. Four custom image links provide the header navigation. Midnight Violet artwork frames her original motto, “Building useful things. Learning what comes next.” A six-cell project table pairs real screenshots with selectable descriptions and evidence links.
 
 This is the GitHub README surface. The live portfolio website is outside this refinement. The reference profile is historical inspiration; its wording, assets and personal facts are not a layout contract.
 
@@ -98,7 +98,7 @@ Artwork uses Arial/Helvetica/sans-serif. The frontmatter sizes are intrinsic SVG
 
 ## Layout
 
-The reading path is identity/contact, motto/introduction, Engineering at work, Projects & open source, tools, credentials, recognition, activity and education/perspective. The native H1, role and four contact links remain unchanged.
+The reading path is identity/contact, motto/introduction, Engineering at work, Projects & open source, tools, credentials, recognition, activity and education/perspective. The native H1 and role remain unchanged; four colored SVG navigation links retain the original destinations.
 
 The introduction canvases are 980 × 205 and 600 × 195, with left insets of 44 and 32 units and 56 units between text baselines. `<picture>` selects the mobile artwork at a viewport maximum of 600px; this changes artwork only.
 
@@ -116,7 +116,7 @@ The introduction has a 14-unit corner radius. Action images have a 7-unit radius
 
 ## Components
 
-- **Native identity and contacts:** H1, engineering role and four text links.
+- **Native identity and contacts:** H1, engineering role and four SVG navigation links.
 - **Static introduction:** two original motto SVGs, with descriptive titles and README alt text.
 - **Project table:** five owned applications and the clearly labelled external Freewrite contribution. Screenshots link to the demo or merged PR; text carries technology and limitations.
 - **Primary action images:** Live Demo (116 × 44) and Read PR (104 × 44).
@@ -146,3 +146,12 @@ Only an aria-hidden cursor moves, interpolating among real active-date positions
 - Don't copy the reference profile's wording, assets or personal facts.
 - Don't promise custom hover states, responsive table stacking, fixed card heights or aligned action baselines.
 - Don't invent metrics, credentials, GitHub awards, upstream acceptance or control over GitHub rendering.
+
+
+### Header navigation
+
+`scripts/build_header_navigation.py` generates four self-contained SVGs: Portfolio (168×56), LinkedIn (128×56), Credly (122×56), Contact (132×56). Each canvas includes a 48-unit visible button and four-unit top/bottom gutters, preserving an eight-unit gap when native inline links wrap on mobile. Visible corners are 11.5 units; an inset white stroke at 19% opacity adds a restrained highlight. Arial/Helvetica labels use 600 weight, 15 units for Portfolio and 14 for the others. Icons are 20 units. Portfolio is the widest primary action and alone carries an external arrow.
+
+Portfolio gradients run #8b3cf0→#5b21b6; LinkedIn #0a66c2→#084f97 with the white [in] silhouette; Credly #ff9b36→#f27616 with #2f1705 ink and an original certification emblem; Contact #047857→#065f46 with a white envelope. White text and icons serve the violet, blue and emerald variants. These opaque surfaces work in either host theme without separate variants. The globe, certification and email icons are authored vectors. LinkedIn branding reference: https://brand.linkedin.com/in-logo .
+
+Native anchors preserve the same Portfolio, LinkedIn, Credly and email destinations and provide keyboard focus/click behavior. Descriptive image alt text supplies each link's accessible name. The row wraps at ordinary whitespace without a fixed-width table, script, remote font, custom hover state or unsupported page CSS. All README content below the header is unchanged by this navigation refinement.
