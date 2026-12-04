@@ -11,6 +11,20 @@ colors:
   secondary-fill: "#292131"
   secondary-ink: "#e4d8f6"
   secondary-border: "#604b76"
+  activity-dark-surface: "#101d18"
+  activity-light-surface: "#f5faf7"
+  activity-dark-ink: "#e5f7ed"
+  activity-light-ink: "#173b2b"
+  activity-dark-empty: "#20352b"
+  activity-light-empty: "#e3eee7"
+  activity-dark-low: "#155e46"
+  activity-dark-medium: "#16835d"
+  activity-dark-high: "#32b982"
+  activity-dark-peak: "#93e9b9"
+  activity-light-low: "#b2ddc2"
+  activity-light-medium: "#67bc8b"
+  activity-light-high: "#25965c"
+  activity-light-peak: "#09673c"
 typography:
   intro-primary:
     fontFamily: "Arial, Helvetica, sans-serif"
@@ -74,7 +88,7 @@ This is the GitHub README surface. The live portfolio website is outside this re
 
 ## Colors
 
-The introduction uses a midnight gradient, muted violet border, pale lavender first line and violet second line. Primary image links use violet with dark ink; secondary links use a darker violet field, pale ink and a visible border. These colors live inside SVG artwork. Existing activity artwork retains its separately defined violet/cyan palette in `scripts/update_activity.py`.
+The introduction uses a midnight gradient, muted violet border, pale lavender first line and violet second line. Primary image links use violet with dark ink; secondary links use a darker violet field, pale ink and a visible border. These colors live inside SVG artwork. The contribution focus has its own restrained emerald surface and five exact count bands: empty, 1–3, 4–6, 7–9 and 10+. Its light/dark palettes come from `scripts/activity_focus.py`; active cells use a vertical gradient ending at 77% opacity. The recent calendar and language disclosure retain the older violet/cyan palette in `scripts/update_activity.py`.
 
 **The Native Host Rule.** GitHub owns page colors, typography, table rendering and link interaction states.
 
@@ -90,7 +104,7 @@ The introduction canvases are 980 × 205 and 600 × 195, with left insets of 44 
 
 Projects occupy a native HTML table with two 50% columns and three rows: five personal applications and one explicitly external Freewrite contribution. Each screenshot requests width 390 and retains its natural aspect ratio. GitHub determines row heights; there is no fixed card height or equal button-baseline guarantee. The table remains two columns on mobile, with text wrapping and host-managed image constraints. No custom CSS or responsive project breakpoint is shipped.
 
-The user explicitly requested this grid after the earlier individual-entry iteration. That latest request supersedes the earlier instruction against restoring a grid. The introduction and action artwork supply visual continuity; GitHub supplies the table's theme and borders. Tools remain a native table, credentials/recognition remain lists and supplementary learning/calendar remain disclosures. The annual activity calendar remains an overview at phone widths.
+The user explicitly requested this grid after the earlier individual-entry iteration. That latest request supersedes the earlier instruction against restoring a grid. The introduction and action artwork supply visual continuity; GitHub supplies the table's theme and borders. Tools remain a native table, credentials/recognition remain lists and supplementary learning/calendar remain disclosures. The contribution focus uses every selected week column on desktop and at most 13 columns per labelled, chronological stacked panel on mobile. `<picture>` chooses its mobile variant at 600px and its dark variant through the color-scheme media query. The recent annual calendar remains an overview inside a disclosure at phone widths.
 
 ## Elevation & Depth
 
@@ -108,7 +122,17 @@ The introduction has a 14-unit corner radius. Action images have a 7-unit radius
 - **Primary action images:** Live Demo (116 × 44) and Read PR (104 × 44).
 - **Secondary action images:** GitHub (98 × 44), Tech notes (116 × 44) and Upstream (112 × 44). These are images inside native anchors, not custom interactive controls.
 - **Evidence distinctions:** Portfolio and Spider Buddy link to public technical notes and disclose that application source is not published. Freewrite links the verified merged upstream PR, without claiming application ownership or upstream deployment.
-- **Credentials and activity:** existing evidence and data semantics are unchanged. Course completions differ from exam credentials; professional recognition differs from GitHub achievements; repository language bytes are not proficiency ratings.
+- **Credentials and activity:** credential evidence semantics remain unchanged. Course completions differ from exam credentials; professional recognition differs from GitHub achievements; repository language bytes are not proficiency ratings.
+
+### Contribution focus
+
+Four generated emerald SVGs (`assets/activity-focus*.svg`) share identical dates and counts. Select the continuous window of at most 26 weeks with the most active days; ties use contribution total, then recency. Trim empty edge weeks to a minimum eight weeks, retaining every interior zero day. The initial committed snapshot, updated 4 December 2026 UTC, shows 14 May–4 November 2023: 23 contributions on 10 active days across 175 consecutive dates. Its historical label, exact range, update date and count legend remain visible.
+
+The initial desktop canvas is 792 × 412; mobile is 560 × 781, with two balanced, labelled panels. These dimensions derive from the selected week count, rather than a fixed layout contract. Desktop cells are 21 units on a 28-unit step; mobile cells are 28 on a 36-unit step. Both use four-unit cell corners and a 12-unit outer radius. Desktop uses a 23-unit title, 14-unit supporting text and 12-unit footer. Mobile increases the title to 32 units, historical range to 19, totals to 22, panel/day/footer labels to 16 and legend text to 14. Both use Arial/Helvetica/sans-serif.
+
+Only an aria-hidden cursor moves, interpolating among real active-date positions over 18 seconds with `cubic-bezier(.45,0,.2,1)`. It never recolors, removes or changes calendar cells. `prefers-reduced-motion: reduce` hides the cursor; the complete static graph and accessible title/description remain. GitHub image proxy support and caching can affect animation. Recent-year activity and public repository language bytes remain in a native disclosure; repeated visible stats, streak and snake panels are removed. Their legacy assets remain available but unused by the README.
+
+**The Exact Calendar Rule.** Preserve real dates, zero days, count bands and explicit historical labels; animation must never simulate contributions or imply a streak.
 
 **The Evidence Rule.** Preserve authentic sources and distinguish owned applications, external contributions, public source, technical notes, credentials and recognition.
 
@@ -116,8 +140,9 @@ The introduction has a 14-unit corner radius. Action images have a 7-unit radius
 
 - Do regenerate the introduction pair and five action images with `scripts/build_profile_header.py` and commit source plus outputs.
 - Do keep identity and factual project content in native selectable text.
-- Do preserve real screenshots, honest demo limitations and the unchanged activity pipeline.
+- Do preserve real screenshots, honest demo limitations and exact activity snapshot data.
 - Do verify the final result with GitHub's native renderer.
+- Do generate and validate the complete activity batch before publication, preserving the last successful committed snapshot on failure.
 - Don't copy the reference profile's wording, assets or personal facts.
 - Don't promise custom hover states, responsive table stacking, fixed card heights or aligned action baselines.
 - Don't invent metrics, credentials, GitHub awards, upstream acceptance or control over GitHub rendering.

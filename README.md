@@ -127,27 +127,31 @@ Five personal projects and one contribution to an external project. Screenshots 
 
 ## GitHub activity
 
-<p align="center">
-  <img src="assets/stats-dark.svg" width="400" alt="Public GitHub repository statistics with the actual snapshot date printed on the card" />
-  <img src="assets/streak-dark.svg" width="400" alt="Current and longest contribution streaks within the displayed calendar window" />
-</p>
-
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/languages-mobile-dark.svg" />
-  <img src="assets/languages-dark.svg" width="100%" alt="Most-used languages by bytes in my public non-fork repositories; this describes code rather than proficiency" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-focus-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/activity-focus-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-focus-dark.svg" />
+  <img src="assets/activity-focus.svg" width="100%" alt="Most active recorded contribution window, with exact dates and counts; interior zero days remain visible" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-  <img src="assets/snake.svg" width="100%" alt="Animated contribution snake based on my actual GitHub contribution calendar" />
-</picture>
-
-<sub>Activity artwork is generated from GitHub data and refreshed daily. Snapshot dates are printed on the cards; the last successful snapshot remains visible if refresh fails. Language shares describe repository bytes, and streaks cover the displayed calendar window.</sub>
+<sub>The most active contiguous period in my recorded GitHub history. The cursor follows real active days; it never changes the counts. Refreshed daily, with the last successful snapshot retained.</sub>
 
 <details>
-<summary>View the contribution calendar</summary>
+<summary>Recent year & repository languages</summary>
 
-<img src="assets/activity-dark.svg" width="100%" alt="My actual GitHub contribution calendar for the past year" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+  <img src="assets/activity.svg" width="100%" alt="Full recent-year GitHub contribution calendar, including inactive days and its exact date range" />
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/languages-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
+  <img src="assets/languages.svg" width="100%" alt="Actual language bytes in public non-fork repositories, rather than proficiency ratings" />
+</picture>
+
+[Native contribution history](https://github.com/Pranjhi?tab=overview) · [Data & attribution audit](ACTIVITY_AUDIT.md)
 
 </details>
 

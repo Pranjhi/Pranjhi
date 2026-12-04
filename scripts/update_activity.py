@@ -6,9 +6,12 @@ import html
 import json
 import os
 from pathlib import Path
+import tempfile
 import time
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
+from activity_focus import checked_days, focus_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 LOGIN = "Pranjhi"
@@ -50,6 +53,7 @@ def fetch():
     result = api("graphql", {
         "query": """query($login: String!) {
           user(login: $login) { contributionsCollection {
+            contributionYears
             contributionCalendar { totalContributions weeks {
               contributionDays { date contributionCount }
             } }
@@ -58,9 +62,27 @@ def fetch():
     })
     if result.get("errors"):
         raise RuntimeError("GitHub contribution API failed; previous SVGs preserved")
-    calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    collection = result["data"]["user"]["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
     days = [d for week in calendar["weeks"] for d in week["contributionDays"]]
-    return {"repos": repos, "languages": languages, "days": days, "updated": dt.datetime.now(dt.timezone.utc).date().isoformat()}
+    now = dt.datetime.now(dt.timezone.utc)
+    history = []
+    years = collection.get('contributionYears', [])
+    for year in range(min(years), now.year+1) if years else []:
+        end = min(now, dt.datetime(year,12,31,23,59,59,tzinfo=dt.timezone.utc))
+        response = api('graphql', {'query': '''query($login:String!, $from:DateTime!, $to:DateTime!) {
+          user(login:$login) { contributionsCollection(from:$from,to:$to) {
+            contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+          } }
+        }''', 'variables': {'login':LOGIN,'from':f'{year}-01-01T00:00:00Z','to':end.isoformat()}})
+        if response.get('errors'):
+            raise RuntimeError('Historical contribution API failed; previous SVGs preserved')
+        annual = response['data']['user']['contributionsCollection']['contributionCalendar']
+        annual_days = [d for week in annual['weeks'] for d in week['contributionDays']]
+        if sum(d['contributionCount'] for d in annual_days) != annual['totalContributions']:
+            raise ValueError('Historical calendar total does not match daily counts')
+        history.extend(annual_days)
+    return {"repos": repos, "languages": languages, "days": days, 'history_days':history or days, "updated": now.date().isoformat()}
 
 
 def streaks(days):
@@ -133,7 +155,7 @@ def language_card(languages, footer, dark, mobile=False):
     return svg(width, height, "Most-used languages by public repository code bytes. " + footer, body, dark)
 
 
-def render(data):
+def render(data, output_dir=None):
     days = sorted(data["days"], key=lambda d: d["date"])
     if not days or any(d["contributionCount"] < 0 for d in days):
         raise ValueError("A valid contribution calendar is required")
@@ -143,6 +165,13 @@ def render(data):
         raise ValueError("Contribution calendar must include the update date")
     if any(dt.date.fromisoformat(b["date"]) - dt.date.fromisoformat(a["date"]) != dt.timedelta(days=1) for a, b in zip(days, days[1:])):
         raise ValueError("Contribution calendar must have contiguous dates")
+    days = checked_days(days, today)
+    history = checked_days(data.get('history_days', days), today)
+    if history[-1]['date'] != data['updated']:
+        raise ValueError('Historical calendar must include the update date')
+    history_map = {d['date']:d['contributionCount'] for d in history}
+    if any(history_map.get(d['date']) != d['contributionCount'] for d in days):
+        raise ValueError('Recent and historical calendars disagree')
     repos = data["repos"]
     original = [r for r in repos if not r.get("fork")]
     values = [(len(repos), "Public repos"), (sum(r["stargazers_count"] for r in original), "Stars received"), (sum(r["forks_count"] for r in original), "Forks received")]
@@ -168,7 +197,7 @@ def render(data):
         body = text(24, 32, "A YEAR OF CONTRIBUTIONS", size=13) + text(24, 55, f"{contributions} contributions · {days[0]['date']} — {days[-1]['date']}", "muted")
         start = dt.date.fromisoformat(days[0]["date"])
         start -= dt.timedelta(days=(start.weekday() + 1) % 7)
-        colors = ["#232333", "#37304d", "#59457e", "#8563b9", "#b39aff"] if dark else ["#eeeaf6", "#d7c9ee", "#b99cd9", "#8c6cb9", "#6c4dba"]
+        colors = ["#20352b", "#155e46", "#16835d", "#32b982", "#93e9b9"] if dark else ["#e3eee7", "#b2ddc2", "#67bc8b", "#25965c", "#09673c"]
         for day in days:
             offset = (dt.date.fromisoformat(day["date"]) - start).days
             count = day["contributionCount"]
@@ -177,16 +206,31 @@ def render(data):
             body += f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{colors[level]}"><title>{day["date"]}: {count} contributions</title></rect>'
         body += text(24, 215, footer + " · GitHub contribution calendar", "muted")
         output[f"activity{suffix}.svg"] = svg(900, 238, f"Contribution calendar for {LOGIN}. {footer}", body, dark)
-    assets = ROOT / "assets"
+        for mobile in (False, True):
+            output[f'activity-focus{"-mobile" if mobile else ""}{suffix}.svg'] = focus_svg(history, data['updated'], dark, mobile)
+    # Validate the complete batch before touching any existing snapshot.
+    for content in output.values():
+        if ET.fromstring(content).tag != '{http://www.w3.org/2000/svg}svg':
+            raise ValueError('Generated asset is not an SVG')
+    snapshot = {'schemaVersion':2,'login':LOGIN,'updated':data['updated'],
+                'repos':[{key:r[key] for key in ('full_name','fork','stargazers_count','forks_count') if key in r} for r in repos],
+                'languages':data.get('languages',{}),'days':days,'history_days':history,
+                'source':'Exact viewer-visible GitHub contribution calendar counts; no private repository details'}
+    output['activity-data.json'] = json.dumps(snapshot, separators=(',',':'))+'\n'
+    assets = Path(output_dir) if output_dir else ROOT / "assets"
     assets.mkdir(exist_ok=True)
-    for name, content in output.items():
-        temporary = assets / (name + ".tmp")
-        temporary.write_text(content)
-        temporary.replace(assets / name)
+    with tempfile.TemporaryDirectory(prefix='.activity-',dir=assets.parent) as stage:
+        stage = Path(stage)
+        for name, content in output.items():
+            (stage/name).write_text(content, encoding='utf-8')
+        for name in output:
+            (stage/name).replace(assets/name)
+    print(f'Generated {len(output)-1} validated SVGs and an exact-count snapshot for {data["updated"]}')
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", type=Path, help="Render a previously verified API snapshot offline")
+    parser.add_argument('--output-dir', type=Path, help='Generate into an isolated directory for workflow verification')
     args = parser.parse_args()
-    render(json.loads(args.snapshot.read_text()) if args.snapshot else fetch())
+    render(json.loads(args.snapshot.read_text()) if args.snapshot else fetch(), args.output_dir)

@@ -8,6 +8,7 @@ on:
       - assets/**
       - scripts/**
       - .github/workflows/check-profile.yml
+      - .github/workflows/profile-assets.yml
   push:
     branches: [main]
     paths:
@@ -16,6 +17,7 @@ on:
       - assets/**
       - scripts/**
       - .github/workflows/check-profile.yml
+      - .github/workflows/profile-assets.yml
 
 permissions:
   contents: read
@@ -35,3 +37,10 @@ jobs:
 
       - name: Validate profile links and SVGs
         run: python3 scripts/validate_profile.py
+
+      - name: Verify live GitHub history fetch and complete SVG generation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/profile-history"
+          python3 scripts/update_activity.py --output-dir "$RUNNER_TEMP/profile-history"
