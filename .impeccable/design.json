@@ -1,126 +1,161 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T01:54:28+05:30",
+  "generatedAt": "2026-12-04",
   "title": "Design System: Pranjhi Singh — GitHub profile",
   "extensions": {
-    "motion": [
-      {
-        "name": "role-cycle",
-        "value": "15s step-end infinite",
-        "purpose": "Show each role for five seconds; reduced-motion disables rotation and preserves the first role."
-      }
-    ],
+    "motion": [],
+    "shadows": [],
     "breakpoints": [
       {
         "name": "mobile-artwork",
         "value": "600px"
       }
     ],
-    "shadows": [],
+    "artwork": {
+      "introGradient": {
+        "type": "linear",
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1,
+        "stops": [
+          {
+            "offset": 0,
+            "token": "midnight-start",
+            "value": "#111015"
+          },
+          {
+            "offset": 1,
+            "token": "midnight-end",
+            "value": "#2c2039"
+          }
+        ]
+      },
+      "introBorder": {
+        "color": "#4c3b60",
+        "width": 1
+      },
+      "secondaryActionBorder": {
+        "color": "#604b76",
+        "width": 1
+      },
+      "actionWidths": {
+        "live-demo": 116,
+        "github": 98,
+        "technical-notes": 116,
+        "read-pr": 104,
+        "upstream": 112
+      },
+      "actionHeight": 44
+    },
     "hostBehavior": {
-      "renderer": "GitHub native Markdown and sanitized HTML",
-      "projectGrid": "Three rows, two 50% table cells per row; remains two columns on mobile.",
-      "interactionStates": "Native link and disclosure hover/focus behavior is owned by GitHub.",
-      "bannerGradient": "linearGradient: #1e1b30 at 0%, #181724 at 67%, #11121d at 100%.",
-      "archive": "assets/universe and scripts/build_brand.py are preserved legacy assets, not current README components."
+      "renderer": "GitHub native Markdown and sanitized HTML; no custom README CSS.",
+      "identity": "Unchanged left-aligned native H1, role and contact links.",
+      "projects": {
+        "columns": 2,
+        "rows": 3,
+        "cells": 6,
+        "columnWidth": "50%",
+        "requestedImageWidth": 390,
+        "imageAspectRatio": "natural",
+        "content": "Five personal applications and one labelled external Freewrite contribution."
+      },
+      "mobile": "The table remains two columns; text wraps. The 600px breakpoint selects introduction artwork only.",
+      "interactionStates": "Native anchors and disclosures inherit GitHub interaction states; action SVGs have no custom states.",
+      "limits": "No fixed cell heights, equal action baselines, custom page background or responsive card stacking. Final native GitHub preview is pending.",
+      "archive": "Previous eight banner, role and contact SVGs remain historical and unused; assets/universe retains the earlier archive."
     }
   },
   "components": [
     {
-      "name": "Name banner",
+      "name": "Static introduction",
       "kind": "custom",
-      "refersTo": "banner",
-      "description": "Current inline SVG specimen from assets/profile/banner.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"238\" viewBox=\"0 0 980 238\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Pranjhi Singh — Software Engineer · MERN Stack Developer · AI-Assisted Engineering</title><defs><linearGradient id=\"surface\"><stop stop-color=\"#1e1b30\"/><stop offset=\".67\" stop-color=\"#181724\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient></defs><rect width=\"980\" height=\"238\" rx=\"10\" fill=\"url(#surface)\"/><g font-family=\"Arial,Helvetica,sans-serif\"><text x=\"40\" y=\"95\" font-size=\"58\" font-weight=\"700\" fill=\"#f5f6fa\">Pranjhi Singh</text><text x=\"40\" y=\"139\" font-size=\"20\" fill=\"#b6b3ce\">Software Engineer · MERN Stack Developer · AI-Assisted Engineering</text><rect x=\"40\" y=\"171\" width=\"108\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"94.0\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">3+ YEARS</text><rect x=\"158\" y=\"171\" width=\"133\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"224.5\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">MERN STACK</text><rect x=\"301\" y=\"171\" width=\"113\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"357.5\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">GRAPHQL</text><rect x=\"424\" y=\"171\" width=\"102\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"475.0\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">CLAUDE</text></g><g font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" text-anchor=\"middle\"><rect x=\"802\" y=\"48\" width=\"125\" height=\"29\" rx=\"4\" fill=\"#181724\" stroke=\"#665b83\"/><text x=\"864\" y=\"67\" fill=\"#86e5e9\">INTERFACE</text><path d=\"M864 77v14\" stroke=\"#86e5e9\" stroke-width=\"1.5\"/><rect x=\"802\" y=\"91\" width=\"125\" height=\"29\" rx=\"4\" fill=\"#181724\" stroke=\"#665b83\"/><text x=\"864\" y=\"110\" fill=\"#86e5e9\">API</text><path d=\"M864 120v14\" stroke=\"#86e5e9\" stroke-width=\"1.5\"/><rect x=\"802\" y=\"134\" width=\"125\" height=\"29\" rx=\"4\" fill=\"#181724\" stroke=\"#665b83\"/><text x=\"864\" y=\"153\" fill=\"#86e5e9\">DATA</text></g></svg>\n",
+      "refersTo": "intro",
+      "description": "Actual authored vector from assets/profile/intro.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"205\" viewBox=\"0 0 980 205\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><defs><linearGradient id=\"midnight\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#111015\"/><stop offset=\"1\" stop-color=\"#2c2039\"/></linearGradient></defs>\n<rect x=\"1\" y=\"1\" width=\"978\" height=\"203\" rx=\"14\" fill=\"url(#midnight)\" stroke=\"#4c3b60\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"44\" y=\"86\" font-size=\"51\" font-weight=\"600\" fill=\"#f1ebff\">Building useful things.</text>\n  <text x=\"44\" y=\"142\" font-size=\"37\" font-weight=\"400\" fill=\"#c1a6ff\">Learning what comes next.</text>\n</g></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "Mobile name banner",
+      "name": "Mobile static introduction",
       "kind": "custom",
-      "refersTo": "banner-mobile",
-      "description": "Current inline SVG specimen from assets/profile/banner-mobile.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"260\" viewBox=\"0 0 600 260\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Pranjhi Singh — Software Engineer · MERN Stack Developer · AI-Assisted Engineering</title><defs><linearGradient id=\"surface\"><stop stop-color=\"#1e1b30\"/><stop offset=\".67\" stop-color=\"#181724\"/><stop offset=\"1\" stop-color=\"#11121d\"/></linearGradient></defs><rect width=\"600\" height=\"260\" rx=\"10\" fill=\"url(#surface)\"/><g font-family=\"Arial,Helvetica,sans-serif\"><text x=\"34\" y=\"95\" font-size=\"48\" font-weight=\"700\" fill=\"#f5f6fa\">Pranjhi Singh</text><text x=\"34\" y=\"139\" font-size=\"21\" fill=\"#b6b3ce\">Software Engineer · MERN Stack Developer</text><text x=\"34\" y=\"170\" font-size=\"21\" fill=\"#b6b3ce\">AI-Assisted Engineering</text><rect x=\"34\" y=\"200\" width=\"108\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"88.0\" y=\"219\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">3+ YEARS</text><rect x=\"152\" y=\"200\" width=\"133\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"218.5\" y=\"219\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">MERN STACK</text><rect x=\"295\" y=\"200\" width=\"113\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"351.5\" y=\"219\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">GRAPHQL</text><rect x=\"418\" y=\"200\" width=\"102\" height=\"28\" rx=\"6\" fill=\"#292638\"/><text x=\"469.0\" y=\"219\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" letter-spacing=\".7\" fill=\"#f4f2ff\">CLAUDE</text></g></svg>\n",
+      "refersTo": "intro-mobile",
+      "description": "Actual authored vector from assets/profile/intro-mobile.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"195\" viewBox=\"0 0 600 195\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><defs><linearGradient id=\"midnight\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#111015\"/><stop offset=\"1\" stop-color=\"#2c2039\"/></linearGradient></defs>\n<rect x=\"1\" y=\"1\" width=\"598\" height=\"193\" rx=\"14\" fill=\"url(#midnight)\" stroke=\"#4c3b60\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"32\" y=\"78\" font-size=\"39\" font-weight=\"600\" fill=\"#f1ebff\">Building useful things.</text>\n  <text x=\"32\" y=\"134\" font-size=\"29\" font-weight=\"400\" fill=\"#c1a6ff\">Learning what comes next.</text>\n</g></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "Role strip",
+      "name": "Live Demo",
       "kind": "custom",
-      "refersTo": "role-strip",
-      "description": "Current inline SVG specimen from assets/profile/roles.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"52\" viewBox=\"0 0 680 52\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Software Engineer at Successive Digital · MERN Stack Developer · AI-Assisted Engineering</title><style>.role{opacity:0}.r0{opacity:1;animation:r0 15s step-end infinite}.r1{animation:r1 15s step-end infinite}.r2{animation:r2 15s step-end infinite}\n@keyframes r0{0%,33.332%{opacity:1}33.333%,100%{opacity:0}}@keyframes r1{0%,33.332%{opacity:0}33.333%,66.665%{opacity:1}66.666%,100%{opacity:0}}@keyframes r2{0%,66.665%{opacity:0}66.666%,99.999%{opacity:1}100%{opacity:0}}\n@media(prefers-reduced-motion:reduce){.role{animation:none!important}.r0{opacity:1}.r1,.r2{opacity:0}}</style><rect width=\"680\" height=\"52\" rx=\"6\" fill=\"#181724\"/><text class=\"role r0\" x=\"340.0\" y=\"34\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"22\" font-weight=\"600\" fill=\"#b39aff\">Software Engineer @ Successive Digital</text><text class=\"role r1\" x=\"340.0\" y=\"34\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"22\" font-weight=\"600\" fill=\"#b39aff\">MERN Stack Developer</text><text class=\"role r2\" x=\"340.0\" y=\"34\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"22\" font-weight=\"600\" fill=\"#b39aff\">AI-Assisted Engineering</text></svg>\n",
+      "refersTo": "action-primary",
+      "description": "Actual authored vector from assets/profile/action-live-demo.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"116\" height=\"44\" viewBox=\"0 0 116 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Live Demo</title><rect x=\".5\" y=\".5\" width=\"115\" height=\"43\" rx=\"7\" fill=\"#c1a6ff\" stroke=\"#c1a6ff\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#21132f\">Live Demo</text><path d=\"M89 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#21132f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "Mobile role strip",
+      "name": "Read PR",
       "kind": "custom",
-      "refersTo": "role-strip-mobile",
-      "description": "Current inline SVG specimen from assets/profile/roles-mobile.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"76\" viewBox=\"0 0 600 76\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Software Engineer at Successive Digital · MERN Stack Developer · AI-Assisted Engineering</title><style>.role{opacity:0}.r0{opacity:1;animation:r0 15s step-end infinite}.r1{animation:r1 15s step-end infinite}.r2{animation:r2 15s step-end infinite}\n@keyframes r0{0%,33.332%{opacity:1}33.333%,100%{opacity:0}}@keyframes r1{0%,33.332%{opacity:0}33.333%,66.665%{opacity:1}66.666%,100%{opacity:0}}@keyframes r2{0%,66.665%{opacity:0}66.666%,99.999%{opacity:1}100%{opacity:0}}\n@media(prefers-reduced-motion:reduce){.role{animation:none!important}.r0{opacity:1}.r1,.r2{opacity:0}}</style><rect width=\"600\" height=\"76\" rx=\"6\" fill=\"#181724\"/><text class=\"role r0\" x=\"300.0\" y=\"30\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"28\" font-weight=\"600\" fill=\"#b39aff\">Software Engineer</text><text class=\"role r0\" x=\"300.0\" y=\"59\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"28\" font-weight=\"600\" fill=\"#b39aff\">at Successive Digital</text><text class=\"role r1\" x=\"300.0\" y=\"47\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"28\" font-weight=\"600\" fill=\"#b39aff\">MERN Stack Developer</text><text class=\"role r2\" x=\"300.0\" y=\"47\" text-anchor=\"middle\" font-family=\"Consolas,monospace\" font-size=\"28\" font-weight=\"600\" fill=\"#b39aff\">AI-Assisted Engineering</text></svg>\n",
+      "refersTo": "action-primary",
+      "description": "Actual authored vector from assets/profile/action-read-pr.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"44\" viewBox=\"0 0 104 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Read PR</title><rect x=\".5\" y=\".5\" width=\"103\" height=\"43\" rx=\"7\" fill=\"#c1a6ff\" stroke=\"#c1a6ff\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#21132f\">Read PR</text><path d=\"M77 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#21132f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "LinkedIn contact",
+      "name": "GitHub",
       "kind": "custom",
-      "refersTo": "contact-badge",
-      "description": "Current inline SVG specimen from assets/profile/linkedin.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"210\" height=\"30\" viewBox=\"0 0 210 30\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Linkedin · Connect</title><rect width=\"210\" height=\"30\" rx=\"3\" fill=\"#444b55\"/><path d=\"M103 0H207Q210 0 210 3V27Q210 30 207 30H103Z\" fill=\"#0969b5\"/><g font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1\" fill=\"white\" text-anchor=\"middle\"><text x=\"51\" y=\"19\">LINKEDIN</text><text x=\"157\" y=\"19\">CONNECT</text></g></svg>\n",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-github.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"98\" height=\"44\" viewBox=\"0 0 98 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">GitHub</title><rect x=\".5\" y=\".5\" width=\"97\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">GitHub</text><path d=\"M71 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "Portfolio contact",
+      "name": "Tech notes",
       "kind": "custom",
-      "refersTo": "contact-badge",
-      "description": "Current inline SVG specimen from assets/profile/portfolio.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"210\" height=\"30\" viewBox=\"0 0 210 30\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Portfolio · Explore</title><rect width=\"210\" height=\"30\" rx=\"3\" fill=\"#444b55\"/><path d=\"M103 0H207Q210 0 210 3V27Q210 30 207 30H103Z\" fill=\"#4e478c\"/><g font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1\" fill=\"white\" text-anchor=\"middle\"><text x=\"51\" y=\"19\">PORTFOLIO</text><text x=\"157\" y=\"19\">EXPLORE</text></g></svg>\n",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-technical-notes.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"116\" height=\"44\" viewBox=\"0 0 116 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Tech notes</title><rect x=\".5\" y=\".5\" width=\"115\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">Tech notes</text><path d=\"M89 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
-      "name": "Credly contact",
+      "name": "Upstream",
       "kind": "custom",
-      "refersTo": "contact-badge",
-      "description": "Current inline SVG specimen from assets/profile/credly.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"210\" height=\"30\" viewBox=\"0 0 210 30\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Credly · Badges</title><rect width=\"210\" height=\"30\" rx=\"3\" fill=\"#444b55\"/><path d=\"M103 0H207Q210 0 210 3V27Q210 30 207 30H103Z\" fill=\"#a84400\"/><g font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1\" fill=\"white\" text-anchor=\"middle\"><text x=\"51\" y=\"19\">CREDLY</text><text x=\"157\" y=\"19\">BADGES</text></g></svg>\n",
-      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
-    },
-    {
-      "name": "Email contact",
-      "kind": "custom",
-      "refersTo": "contact-badge",
-      "description": "Current inline SVG specimen from assets/profile/email.svg. Native README links provide interaction states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"210\" height=\"30\" viewBox=\"0 0 210 30\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Email · Say Hello</title><rect width=\"210\" height=\"30\" rx=\"3\" fill=\"#444b55\"/><path d=\"M103 0H207Q210 0 210 3V27Q210 30 207 30H103Z\" fill=\"#b82e3b\"/><g font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1\" fill=\"white\" text-anchor=\"middle\"><text x=\"51\" y=\"19\">EMAIL</text><text x=\"157\" y=\"19\">SAY HELLO</text></g></svg>\n",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-upstream.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"112\" height=\"44\" viewBox=\"0 0 112 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Upstream</title><rect x=\".5\" y=\".5\" width=\"111\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">Upstream</text><path d=\"M85 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
       "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     }
   ],
   "narrative": {
-    "northStar": "A compact engineering portfolio",
-    "overview": "An original graphite, violet and cyan header leads into native GitHub text, real project screenshots and linked evidence. The reference inspired hierarchy and compactness only; GitHub controls host styling.",
+    "northStar": "A personal engineering notebook",
+    "overview": "Pranjhi's name, role and contact links lead as left-aligned native text. Midnight Violet artwork frames her original motto, “Building useful things. Learning what comes next.” A six-cell project table pairs real screenshots with selectable descriptions and evidence links.\n\nThis is the GitHub README surface. The live portfolio website is outside this refinement. The reference profile is historical inspiration; its wording, assets and personal facts are not a layout contract.",
     "keyCharacteristics": [
-      "Eight original header SVGs.",
-      "Visible experience and compact credentials.",
-      "Five real applications plus one explicitly external contribution.",
-      "Native two-column project table with honest mobile readability limits."
+      "native identity text",
+      "restrained static artwork",
+      "real screenshots",
+      "clearly labelled ownership",
+      "linked evidence"
     ],
     "rules": [
       {
         "name": "The Native Host Rule",
-        "body": "Artwork has its own canvas; GitHub owns host typography, interaction states and themes.",
+        "body": "GitHub owns page colors, typography, table rendering and link interaction states.",
         "section": "colors"
       },
       {
         "name": "The Evidence Rule",
-        "body": "Keep authentic sources beside claims and preserve distinctions between project ownership, contribution, credentials and recognition.",
+        "body": "Preserve authentic sources and distinguish owned applications, external contributions, public source, technical notes, credentials and recognition.",
         "section": "components"
       }
     ],
     "dos": [
-      "Do regenerate current SVGs from scripts/build_profile_header.py.",
-      "Do keep factual content and evidence links in native text.",
-      "Do preserve real screenshots and the existing activity pipeline."
+      "Do regenerate the introduction pair and five action images with `scripts/build_profile_header.py` and commit source plus outputs.",
+      "Do keep identity and factual project content in native selectable text.",
+      "Do preserve real screenshots, honest demo limitations and the unchanged activity pipeline.",
+      "Do verify the final result with GitHub's native renderer."
     ],
     "donts": [
-      "Don't copy the reference identity or personal facts.",
-      "Don't present professional honours as native GitHub achievements.",
-      "Don't promise mobile table stacking or GitHub animation behavior."
+      "Don't copy the reference profile's wording, assets or personal facts.",
+      "Don't promise custom hover states, responsive table stacking, fixed card heights or aligned action baselines.",
+      "Don't invent metrics, credentials, GitHub awards, upstream acceptance or control over GitHub rendering."
     ]
   }
 }

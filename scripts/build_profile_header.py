@@ -1,55 +1,40 @@
-"""Generate original local SVGs for the compact, reference-inspired profile."""
+"""Generate Midnight Violet introduction and action artwork for GitHub Markdown.
+
+Previous banner, role and badge assets are retained as historical artwork;
+The README retains native text and links; SVGs supply only self-contained artwork.
+"""
 from html import escape
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / 'assets' / 'profile'
 OUT.mkdir(parents=True, exist_ok=True)
-
-
-def svg(name, width, height, title, body):
-    (OUT / name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title"><title id="title">{escape(title)}</title>{body}</svg>\n', encoding='utf-8')
-
+TITLE = 'Building useful things. Learning what comes next.'
 
 for mobile in (False, True):
-    w, h = (600, 260) if mobile else (980, 238)
-    x = 34 if mobile else 40
-    subtitles = (['Software Engineer · MERN Stack Developer', 'AI-Assisted Engineering'] if mobile else
-                 ['Software Engineer · MERN Stack Developer · AI-Assisted Engineering'])
-    content = f'<text x="{x}" y="95" font-size="{48 if mobile else 58}" font-weight="700" fill="#f5f6fa">Pranjhi Singh</text>'
-    for i, line in enumerate(subtitles):
-        content += f'<text x="{x}" y="{139+i*31}" font-size="{21 if mobile else 20}" fill="#b6b3ce">{line}</text>'
-    y = 200 if mobile else 171
-    for label, width in [('3+ YEARS', 108), ('MERN STACK', 133), ('GRAPHQL', 113), ('CLAUDE', 102)]:
-        content += f'<rect x="{x}" y="{y}" width="{width}" height="28" rx="6" fill="#292638"/><text x="{x+width/2}" y="{y+19}" text-anchor="middle" font-size="12" font-weight="600" letter-spacing=".7" fill="#f4f2ff">{label}</text>'
-        x += width + 10
-    geometry = ''
-    if not mobile:
-        geometry = '<g font-family="Arial,Helvetica,sans-serif" font-size="13" text-anchor="middle">'
-        for i, label in enumerate(['INTERFACE', 'API', 'DATA']):
-            y = 48 + i*43
-            geometry += f'<rect x="802" y="{y}" width="125" height="29" rx="4" fill="#181724" stroke="#665b83"/><text x="864" y="{y+19}" fill="#86e5e9">{label}</text>'
-            if i < 2:
-                geometry += f'<path d="M864 {y+29}v14" stroke="#86e5e9" stroke-width="1.5"/>'
-        geometry += '</g>'
-    svg('banner-mobile.svg' if mobile else 'banner.svg', w, h,
-        'Pranjhi Singh — Software Engineer · MERN Stack Developer · AI-Assisted Engineering',
-        f'<defs><linearGradient id="surface"><stop stop-color="#1e1b30"/><stop offset=".67" stop-color="#181724"/><stop offset="1" stop-color="#11121d"/></linearGradient></defs><rect width="{w}" height="{h}" rx="10" fill="url(#surface)"/><g font-family="Arial,Helvetica,sans-serif">{content}</g>{geometry}')
+    width, height = (600, 195) if mobile else (980, 205)
+    x = 32 if mobile else 44
+    size = 39 if mobile else 51
+    y = 78 if mobile else 86
+    # Countable geometry frames the two lines; the identity and contacts stay
+    # selectable native text above this artwork, rather than a name-card clone.
+    body = f'''<defs><linearGradient id="midnight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111015"/><stop offset="1" stop-color="#2c2039"/></linearGradient></defs>
+<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="url(#midnight)" stroke="#4c3b60"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="{x}" y="{y}" font-size="{size}" font-weight="600" fill="#f1ebff">Building useful things.</text>
+  <text x="{x}" y="{y+56}" font-size="{29 if mobile else 37}" font-weight="400" fill="#c1a6ff">Learning what comes next.</text>
+</g>'''
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title"><title id="title">{escape(TITLE)}</title>{body}</svg>\n'''
+    (OUT / ('intro-mobile.svg' if mobile else 'intro.svg')).write_text(svg, encoding='utf-8')
 
-roles = ['Software Engineer @ Successive Digital', 'MERN Stack Developer', 'AI-Assisted Engineering']
-style = '''<style>.role{opacity:0}.r0{opacity:1;animation:r0 15s step-end infinite}.r1{animation:r1 15s step-end infinite}.r2{animation:r2 15s step-end infinite}
-@keyframes r0{0%,33.332%{opacity:1}33.333%,100%{opacity:0}}@keyframes r1{0%,33.332%{opacity:0}33.333%,66.665%{opacity:1}66.666%,100%{opacity:0}}@keyframes r2{0%,66.665%{opacity:0}66.666%,99.999%{opacity:1}100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.role{animation:none!important}.r0{opacity:1}.r1,.r2{opacity:0}}</style>'''
-for mobile in (False, True):
-    width, height = (600, 76) if mobile else (680, 52)
-    body = style + f'<rect width="{width}" height="{height}" rx="6" fill="#181724"/>'
-    for i, role in enumerate(roles):
-        lines = ['Software Engineer', 'at Successive Digital'] if mobile and i == 0 else [role]
-        for j, line in enumerate(lines):
-            y = (30+j*29 if len(lines)==2 else 47) if mobile else 34
-            body += f'<text class="role r{i}" x="{width/2}" y="{y}" text-anchor="middle" font-family="Consolas,monospace" font-size="{28 if mobile else 22}" font-weight="600" fill="#b39aff">{escape(line)}</text>'
-    svg('roles-mobile.svg' if mobile else 'roles.svg', width, height, 'Software Engineer at Successive Digital · MERN Stack Developer · AI-Assisted Engineering', body)
+for name, label, width, primary in [
+    ('live-demo', 'Live Demo', 116, True),
+    ('github', 'GitHub', 98, False),
+    ('technical-notes', 'Tech notes', 116, False),
+    ('read-pr', 'Read PR', 104, True),
+    ('upstream', 'Upstream', 112, False),
+]:
+    background, foreground = ('#c1a6ff', '#21132f') if primary else ('#292131', '#e4d8f6')
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="44" viewBox="0 0 {width} 44" role="img" aria-labelledby="title"><title id="title">{escape(label)}</title><rect x=".5" y=".5" width="{width-1}" height="43" rx="7" fill="{background}" stroke="{'#c1a6ff' if primary else '#604b76'}"/><text x="14" y="27" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="{foreground}">{escape(label)}</text><path d="M{width-27} 27l10-10m-9 0h9v9" fill="none" stroke="{foreground}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>\n'''
+    (OUT / f'action-{name}.svg').write_text(svg, encoding='utf-8')
 
-for filename, label, action, color in [('linkedin.svg','LINKEDIN','CONNECT','#0969b5'),('portfolio.svg','PORTFOLIO','EXPLORE','#4e478c'),('credly.svg','CREDLY','BADGES','#a84400'),('email.svg','EMAIL','SAY HELLO','#b82e3b')]:
-    svg(filename, 210, 30, f'{label.title()} · {action.title()}', f'<rect width="210" height="30" rx="3" fill="#444b55"/><path d="M103 0H207Q210 0 210 3V27Q210 30 207 30H103Z" fill="{color}"/><g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="white" text-anchor="middle"><text x="51" y="19">{label}</text><text x="157" y="19">{action}</text></g>')
-
-print('Generated eight compact profile SVGs.')
+print('Generated two static introductions and five link-button SVGs.')

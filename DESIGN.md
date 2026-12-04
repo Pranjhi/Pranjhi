@@ -1,147 +1,123 @@
 ---
 name: Pranjhi Singh — GitHub profile
-description: Compact native GitHub reading with original graphite, violet and cyan artwork and linked evidence.
+description: Midnight Violet artwork and native GitHub text, grounded in real projects and contribution evidence.
 colors:
-  violet: "#b39aff"
-  cyan: "#86e5e9"
-  graphite-start: "#1e1b30"
-  panel: "#181724"
-  graphite-end: "#11121d"
-  heading: "#f5f6fa"
-  lavender: "#f4f2ff"
-  muted: "#b6b3ce"
-  chip: "#292638"
-  diagram-border: "#665b83"
-  badge-label: "#444b55"
-  linkedin: "#0969b5"
-  portfolio: "#4e478c"
-  credly: "#a84400"
-  email: "#b82e3b"
-  white: "#ffffff"
+  midnight-start: "#111015"
+  midnight-end: "#2c2039"
+  intro-border: "#4c3b60"
+  lavender: "#f1ebff"
+  violet: "#c1a6ff"
+  primary-ink: "#21132f"
+  secondary-fill: "#292131"
+  secondary-ink: "#e4d8f6"
+  secondary-border: "#604b76"
 typography:
-  banner-name:
+  intro-primary:
     fontFamily: "Arial, Helvetica, sans-serif"
-    fontSize: "58px"
-    fontWeight: 700
-  banner-name-mobile:
-    fontFamily: "Arial, Helvetica, sans-serif"
-    fontSize: "48px"
-    fontWeight: 700
-  banner-subtitle:
-    fontFamily: "Arial, Helvetica, sans-serif"
-    fontSize: "20px"
-  banner-subtitle-mobile:
-    fontFamily: "Arial, Helvetica, sans-serif"
-    fontSize: "21px"
-  role:
-    fontFamily: "Consolas, monospace"
-    fontSize: "22px"
+    fontSize: "51px"
     fontWeight: 600
-  role-mobile:
-    fontFamily: "Consolas, monospace"
-    fontSize: "28px"
-    fontWeight: 600
-  badge:
+  intro-secondary:
     fontFamily: "Arial, Helvetica, sans-serif"
-    fontSize: "11px"
-    fontWeight: 700
-    letterSpacing: "1px"
+    fontSize: "37px"
+    fontWeight: 400
+  intro-primary-mobile:
+    fontFamily: "Arial, Helvetica, sans-serif"
+    fontSize: "39px"
+    fontWeight: 600
+  intro-secondary-mobile:
+    fontFamily: "Arial, Helvetica, sans-serif"
+    fontSize: "29px"
+    fontWeight: 400
+  action-label:
+    fontFamily: "Arial, Helvetica, sans-serif"
+    fontSize: "13px"
+    fontWeight: 600
 rounded:
-  banner: "10px"
-  strip: "6px"
-  diagram: "4px"
-  badge: "3px"
+  intro: "14px"
+  action: "7px"
 components:
-  banner:
-    textColor: "{colors.heading}"
-    rounded: "{rounded.banner}"
+  intro:
+    textColor: "{colors.lavender}"
+    rounded: "{rounded.intro}"
     width: "980px"
-    height: "238px"
-  banner-mobile:
-    textColor: "{colors.heading}"
-    rounded: "{rounded.banner}"
+    height: "205px"
+  intro-mobile:
+    textColor: "{colors.lavender}"
+    rounded: "{rounded.intro}"
     width: "600px"
-    height: "260px"
-  role-strip:
-    backgroundColor: "{colors.panel}"
-    textColor: "{colors.violet}"
-    typography: "{typography.role}"
-    rounded: "{rounded.strip}"
-    width: "680px"
-    height: "52px"
-  role-strip-mobile:
-    backgroundColor: "{colors.panel}"
-    textColor: "{colors.violet}"
-    typography: "{typography.role-mobile}"
-    rounded: "{rounded.strip}"
-    width: "600px"
-    height: "76px"
-  contact-badge:
-    backgroundColor: "{colors.badge-label}"
-    textColor: "{colors.white}"
-    typography: "{typography.badge}"
-    rounded: "{rounded.badge}"
-    width: "210px"
-    height: "30px"
+    height: "195px"
+  action-primary:
+    backgroundColor: "{colors.violet}"
+    textColor: "{colors.primary-ink}"
+    typography: "{typography.action-label}"
+    rounded: "{rounded.action}"
+    height: "44px"
+  action-secondary:
+    backgroundColor: "{colors.secondary-fill}"
+    textColor: "{colors.secondary-ink}"
+    typography: "{typography.action-label}"
+    rounded: "{rounded.action}"
+    height: "44px"
+  project-image:
+    width: "390px"
 ---
 
 ## Overview
 
-**Creative North Star: "A compact engineering portfolio"**
+**Creative North Star: "A personal engineering notebook"**
 
-A small original name banner and rotating role strip establish Pranjhi Singh's graphite, violet and cyan identity. Native text introduces experience, followed by real project images and concise linked evidence. The reference profile [sharma-prawal](https://github.com/sharma-prawal) inspired the professional hierarchy and two-column project arrangement; the user explicitly requested inspiration only.
+Pranjhi's name, role and contact links lead as left-aligned native text. Midnight Violet artwork frames her original motto, “Building useful things. Learning what comes next.” A six-cell project table pairs real screenshots with selectable descriptions and evidence links.
 
-GitHub supplies body typography, headings, links, tables, disclosures, focus states and page themes. The repository supplies Markdown and self-contained artwork, without a custom host stylesheet.
+This is the GitHub README surface. The live portfolio website is outside this refinement. The reference profile is historical inspiration; its wording, assets and personal facts are not a layout contract.
 
-**Key characteristics:** compact reading, original local SVGs, real screenshots, visible experience and factual evidence.
+**Key characteristics:** native identity text, restrained static artwork, real screenshots, clearly labelled ownership and linked evidence.
 
 ## Colors
 
-The banner moves from graphite-start through panel to graphite-end. Violet carries the role strip; cyan marks the desktop interface/API/data diagram. Muted lavender supports subtitles, and pale heading text supplies the name. Four contact badges pair a shared grey label with their own action color. These are artwork colors, not prescriptions for GitHub's page.
+The introduction uses a midnight gradient, muted violet border, pale lavender first line and violet second line. Primary image links use violet with dark ink; secondary links use a darker violet field, pale ink and a visible border. These colors live inside SVG artwork. Existing activity artwork retains its separately defined violet/cyan palette in `scripts/update_activity.py`.
 
-`scripts/build_profile_header.py` is the current artwork source. Existing activity assets keep the independent palette in `scripts/update_activity.py`.
-
-**The Native Host Rule.** Keep each SVG legible on its own canvas in either GitHub theme. GitHub controls surrounding colors and interaction styling.
+**The Native Host Rule.** GitHub owns page colors, typography, table rendering and link interaction states.
 
 ## Typography
 
-Banner text uses Arial/Helvetica/sans-serif; roles use Consolas/monospace. Sizes in the frontmatter are SVG user units at intrinsic size and scale with image width. The desktop name is 58 units and mobile name 48; role sizes are 22 and 28. Contact badges use 11-unit uppercase labels. Native README text repeats the factual identity and role information and supplies selectable descriptions and evidence links.
+Artwork uses Arial/Helvetica/sans-serif. The frontmatter sizes are intrinsic SVG user units, not guaranteed rendered CSS sizes. Identity, project titles, descriptions, technology lines, experience and credentials remain selectable native text. Heading levels and text styling inherit GitHub's renderer. Each image link has a descriptive, destination-specific alt label.
 
 ## Layout
 
-The reading path is banner, roles, four contact links, introduction, experience, selected projects, skills, certifications, honours, GitHub activity and education/contact. The header generator writes eight SVGs: a desktop/mobile banner pair, a desktop/mobile role pair and four contact badges.
+The reading path is identity/contact, motto/introduction, Engineering at work, Projects & open source, tools, credentials, recognition, activity and education/perspective. The native H1, role and four contact links remain unchanged.
 
-The banner uses 980 × 238 and 600 × 260 canvases. The role strip uses 680 × 52 and 600 × 76; `<picture>` selects mobile variants at a viewport maximum of 600px. The four 210 × 30 contact links wrap naturally. Banner left insets are 40 units on desktop and 34 on mobile, with 10-unit gaps between qualification chips.
+The introduction canvases are 980 × 205 and 600 × 195, with left insets of 44 and 32 units and 56 units between text baselines. `<picture>` selects the mobile artwork at a viewport maximum of 600px; this changes artwork only.
 
-Projects use three rows of two top-aligned 50% table cells: five actual applications and one explicitly external Freewrite contribution. The table remains two columns on mobile; smaller images and wrapped descriptions are a readability tradeoff. No custom mobile stacking is promised. Certificates and honours use native lists, and supplementary learning/calendar content uses native disclosures. Two activity cards are rendered at 400px widths; the language and snake artwork scale to the document width. The year calendar remains an overview on phones.
+Projects occupy a native HTML table with two 50% columns and three rows: five personal applications and one explicitly external Freewrite contribution. Each screenshot requests width 390 and retains its natural aspect ratio. GitHub determines row heights; there is no fixed card height or equal button-baseline guarantee. The table remains two columns on mobile, with text wrapping and host-managed image constraints. No custom CSS or responsive project breakpoint is shipped.
 
-The local preview is an approximation. Final GitHub Markdown, sanitization, image proxies, caching and SVG animation behavior are controlled by GitHub.
+The user explicitly requested this grid after the earlier individual-entry iteration. That latest request supersedes the earlier instruction against restoring a grid. The introduction and action artwork supply visual continuity; GitHub supplies the table's theme and borders. Tools remain a native table, credentials/recognition remain lists and supplementary learning/calendar remain disclosures. The annual activity calendar remains an overview at phone widths.
 
 ## Elevation & Depth
 
-Artwork stays flat. The banner uses a horizontal three-stop graphite gradient; darker diagram boxes and a thin muted outline establish grouping. There are no authored drop shadows, glass effects or host-page elevation rules.
+The introduction uses a diagonal tonal gradient and a one-unit border, without shadow or animation. Action images use flat fills and borders. There is no custom page background, host-page elevation or hover system.
 
 ## Shapes
 
-The banner has a 10-unit corner radius; the role strip and qualification chips use 6, diagram boxes 4, and contact badges 3. The desktop engineering diagram is three linked rectangular labels. Project screenshots retain their original image content within GitHub's native table geometry.
+The introduction has a 14-unit corner radius. Action images have a 7-unit radius and 44-unit height. Screenshots retain their existing content and aspect ratios; the host controls their surrounding table geometry.
 
 ## Components
 
-- **Name banner:** Pranjhi Singh, engineering subtitle and four factual qualification chips. The desktop diagram links INTERFACE, API and DATA; mobile omits it and splits the subtitle.
-- **Role strip:** three roles rotate every five seconds in a 15-second step cycle. Reduced-motion styles show the first role statically. The mobile employer role uses two lines. This is a role rotation, not a typing animation.
-- **Contact badges:** original split-label SVGs for LinkedIn, portfolio, Credly and email, each wrapped in a native link. No custom hover or focus styles are shipped.
-- **Project table:** five application screenshots with honest demo/source/technical-note labels; the sixth tile identifies an external contribution and links its PR/upstream. A local import-fixture screenshot illustrates the seven-line conversation-ID fix; it does not establish ownership of Freewrite or a merged contribution.
-- **Credentials and honours:** compact native text links to Credly or existing scans. Anthropic course completions remain distinct from exam credentials. Professional honours and problem-solving evidence remain separate from GitHub-native achievement badges.
-- **Activity:** existing statistics, byte-based language shares, contribution snake and calendar are unchanged. Snapshot dates and stale-on-refresh-failure behavior stay visible; bytes are not skill ratings.
+- **Native identity and contacts:** H1, engineering role and four text links.
+- **Static introduction:** two original motto SVGs, with descriptive titles and README alt text.
+- **Project table:** five owned applications and the clearly labelled external Freewrite contribution. Screenshots link to the demo or merged PR; text carries technology and limitations.
+- **Primary action images:** Live Demo (116 × 44) and Read PR (104 × 44).
+- **Secondary action images:** GitHub (98 × 44), Tech notes (116 × 44) and Upstream (112 × 44). These are images inside native anchors, not custom interactive controls.
+- **Evidence distinctions:** Portfolio and Spider Buddy link to public technical notes and disclose that application source is not published. Freewrite links the verified merged upstream PR, without claiming application ownership or upstream deployment.
+- **Credentials and activity:** existing evidence and data semantics are unchanged. Course completions differ from exam credentials; professional recognition differs from GitHub achievements; repository language bytes are not proficiency ratings.
 
-**The Evidence Rule.** Keep authentic sources beside claims and distinguish public application source, technical notes, course completion, professional recognition and external contributions.
+**The Evidence Rule.** Preserve authentic sources and distinguish owned applications, external contributions, public source, technical notes, credentials and recognition.
 
 ## Do's and Don'ts
 
-- Do regenerate the eight header SVGs from `scripts/build_profile_header.py` and commit source plus output.
-- Do keep experience, project descriptions, credential evidence and contact actions in native text.
-- Do retain real screenshots and identify labelled sample catalogs, browser previews and local-only persistence honestly.
-- Do preserve the existing activity pipeline and its last successful snapshot on failure.
-- Don't copy reference identity assets, personal facts or wording.
-- Don't restore the archived full-width PRANJHI.EXE showcase as the current design system.
-- Don't invent metrics, credentials, native GitHub awards, merged PRs or responsive behavior that the README cannot implement.
+- Do regenerate the introduction pair and five action images with `scripts/build_profile_header.py` and commit source plus outputs.
+- Do keep identity and factual project content in native selectable text.
+- Do preserve real screenshots, honest demo limitations and the unchanged activity pipeline.
+- Do verify the final result with GitHub's native renderer.
+- Don't copy the reference profile's wording, assets or personal facts.
+- Don't promise custom hover states, responsive table stacking, fixed card heights or aligned action baselines.
+- Don't invent metrics, credentials, GitHub awards, upstream acceptance or control over GitHub rendering.
