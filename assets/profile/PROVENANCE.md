@@ -30,3 +30,8 @@ GitHub activity still comes from the existing `scripts/update_activity.py` and c
 ## Header navigation — 4 December 2026
 
 The four `nav-*.svg` files come from `scripts/build_header_navigation.py`, independently of the retained project-action generator. They replace only the header's four plain links. Portfolio is violet with a globe and external arrow; LinkedIn uses brand blue and the recognizable white [in] silhouette ([brand reference](https://brand.linkedin.com/in-logo)); Credly is orange with an authored certification icon; Contact is emerald with an authored envelope. Rounded 48-unit button faces sit in 56-unit canvases with built-in wrap gutters. No external fonts, CSS hover, JavaScript, Shields.io service or raster assets are used. Destinations remain unchanged.
+
+
+## Typewriter introduction
+
+`typing.svg` and `typing-dark.svg` are original code-generated vectors from `scripts/build_typing_header.py`. Their four phrases describe existing profile experience; no manager/senior title is inferred from the user's visual reference. The reference supplies the typewriter behavior only. The user explicitly requested AI-assisted Development as an additional phrase. Self-contained CSS clip-path/transform animations, system monospace text and reduced-motion static fallback require no hosted service or JavaScript.
