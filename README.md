@@ -23,67 +23,70 @@ I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ y
 - Debug application issues, contribute to technology upgrades and support production releases.
 - Collaborate with engineering and product teams, using **Git and SonarQube** to support code quality.
 
-## Things I’ve made
+## Projects & open source
 
-Five working projects, from expressive interfaces to practical everyday tools. Each screenshot opens the live application or browser demo.
+Five personal projects and one contribution to an external project. Screenshots open the live demo or the merged pull request.
 
-### Cursor-Tracking Portfolio
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Cursor-Tracking Portfolio</h3>
+<p><sub>Personal project</sub></p>
+<a href="https://pranjhi-portfolio.vercel.app"><img src="assets/projects/cursor-portfolio-real.jpg" width="390" alt="Cursor-Tracking Portfolio — actual application screenshot" /></a>
+<p>A personal portfolio with a cursor-responsive portrait, reduced-motion support and a static touch fallback.</p>
+<p><sub>React · TypeScript · Canvas 2D · GSAP · Vite</sub></p>
+<p><a href="https://pranjhi-portfolio.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Cursor-Tracking Portfolio — Live Demo" height="44" /></a> <a href="projects/cursor-tracking-portfolio.md"><img src="assets/profile/action-technical-notes.svg" alt="Cursor-Tracking Portfolio — GitHub technical notes; app source is not public" height="44" /></a></p>
+<p><sub>Public technical notes; application source is not published.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>Spider Buddy</h3>
+<p><sub>Desktop companion · browser preview</sub></p>
+<a href="https://spider-buddy.vercel.app"><img src="assets/projects/spider-buddy-real.jpg" width="390" alt="Spider Buddy — actual application screenshot" /></a>
+<p>A character-driven reminder companion with scheduling, tray controls and Join, Snooze and Dismiss actions. The demo is its browser preview.</p>
+<p><sub>Electron · React · TypeScript · Three.js · WebGL</sub></p>
+<p><a href="https://spider-buddy.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Spider Buddy — Live Demo" height="44" /></a> <a href="projects/spider-buddy.md"><img src="assets/profile/action-technical-notes.svg" alt="Spider Buddy — GitHub technical notes; app source is not public" height="44" /></a></p>
+<p><sub>Public technical notes; application source is not published.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Mobile Vista</h3>
+<p><sub>Personal project · sample catalog</sub></p>
+<a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" width="390" alt="Mobile Vista — actual application screenshot" /></a>
+<p>Search, filter, shortlist and compare devices. The MERN project has a local Express/MongoDB API; the public demo uses a labelled sample catalog.</p>
+<p><sub>React · Ant Design · Node.js · Express · MongoDB</sub></p>
+<p><a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Mobile Vista — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/profile/action-github.svg" alt="Mobile Vista — GitHub source" height="44" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Frame</h3>
+<p><sub>Personal project · video discovery</sub></p>
+<a href="https://frame-pranjhi.vercel.app"><img src="assets/projects/video-discovery-real.jpg" width="390" alt="Frame — actual application screenshot" /></a>
+<p>Real YouTube embeds, curated search and category filters, plus browser-local watch later, likes and history.</p>
+<p><sub>React · JavaScript · YouTube Embed · Local Storage</sub></p>
+<p><a href="https://frame-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Frame — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/profile/action-github.svg" alt="Frame — GitHub source" height="44" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Tandem</h3>
+<p><sub>Personal project · task workspace</sub></p>
+<a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" width="390" alt="Tandem — actual application screenshot" /></a>
+<p>Drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.</p>
+<p><sub>React · JavaScript · CSS · REST API · Local Storage</sub></p>
+<p><a href="https://tandem-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Tandem — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/profile/action-github.svg" alt="Tandem — GitHub source" height="44" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Freewrite</h3>
+<p><sub>External open-source contribution</sub></p>
+<a href="https://github.com/Loupystudio-software/Freewrite/pull/5"><img src="assets/projects/freewrite-contribution.jpg" width="390" alt="Freewrite — actual contribution preview" /></a>
+<p>Display the stored Dialogue System conversation ID with its existing Auto fallback. Merged upstream on 4 December 2026. Local build, type checks and import/export checks passed.</p>
+<p><sub>React · TypeScript · Open source</sub></p>
+<p><a href="https://github.com/Loupystudio-software/Freewrite/pull/5"><img src="assets/profile/action-read-pr.svg" alt="Read the merged Freewrite pull request" height="44" /></a> <a href="https://github.com/Loupystudio-software/Freewrite"><img src="assets/profile/action-upstream.svg" alt="Freewrite — upstream GitHub repository" height="44" /></a></p>
+</td>
+</tr>
+</table>
 
-<a href="https://pranjhi-portfolio.vercel.app"><img width="420" src="assets/projects/cursor-portfolio-real.jpg" alt="Cursor-Tracking Portfolio — Actual portfolio landing page with a cursor-responsive portrait" /></a>
-
-A personal portfolio with a cursor-responsive portrait, reduced-motion support and a static touch fallback.
-
-<a href="https://pranjhi-portfolio.vercel.app">Live</a> · <a href="projects/cursor-tracking-portfolio.md">Technical notes</a>
-
-<sub>React · TypeScript · Canvas 2D · GSAP · Vite</sub>
-
-### Spider Buddy
-
-<a href="https://spider-buddy.vercel.app"><img width="420" src="assets/projects/spider-buddy-real.jpg" alt="Spider Buddy — Actual browser preview of the desktop reminder companion" /></a>
-
-A character-driven desktop reminder companion with scheduling, tray controls and Join, Snooze and Dismiss actions. The demo is its browser preview.
-
-<a href="https://spider-buddy.vercel.app">Live preview</a> · <a href="projects/spider-buddy.md">Technical notes</a>
-
-<sub>Electron · React · TypeScript · Three.js · WebGL</sub>
-
-### Mobile Vista
-
-<a href="https://mobile-vista-pranjhi.vercel.app"><img width="420" src="assets/projects/mobile-vista-real.jpg" alt="Mobile Vista — Actual device catalog with search, filters and comparison controls" /></a>
-
-Search, filter, shortlist and compare devices. The MERN project has a local Express/MongoDB API; the public demo uses a labelled sample catalog.
-
-<a href="https://mobile-vista-pranjhi.vercel.app">Live sample catalog</a> · <a href="https://github.com/Pranjhi/mobile-viesta-by-mern">Code</a>
-
-<sub>React · Ant Design · Node.js · Express · MongoDB</sub>
-
-### Tandem
-
-<a href="https://tandem-pranjhi.vercel.app"><img width="420" src="assets/projects/kanban-board-real.jpg" alt="Tandem — Actual workspace with grouped columns and editable task cards" /></a>
-
-A task workspace with drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.
-
-<a href="https://tandem-pranjhi.vercel.app">Live workspace</a> · <a href="https://github.com/Pranjhi/Kanban-Board">Code</a>
-
-<sub>React · JavaScript · CSS · REST API · Local Storage</sub>
-
-### Frame
-
-<a href="https://frame-pranjhi.vercel.app"><img width="420" src="assets/projects/video-discovery-real.jpg" alt="Frame — Actual video discovery interface with real YouTube thumbnails" /></a>
-
-A video discovery space with real YouTube embeds, curated search and category filters, plus browser-local watch later, likes and history.
-
-<a href="https://frame-pranjhi.vercel.app">Live</a> · <a href="https://github.com/Pranjhi/My-YouTube-Clone">Code</a>
-
-<sub>React · JavaScript · YouTube Embed · Local Storage</sub>
-
-
-<sub>Portfolio and Spider Buddy currently have public technical notes rather than public application-source repositories. <a href="https://github.com/Pranjhi?tab=repositories">Browse all repositories →</a></sub>
-
-## Contributing beyond my own projects
-
-**[Freewrite — conversation IDs in the inspector](https://github.com/Loupystudio-software/Freewrite/pull/5)**<br />
-A focused contribution to an external narrative editor: display the stored Dialogue System conversation ID, with the existing Auto fallback. **Merged upstream on 4 December 2026.** Local build, type checks and import/export checks passed. [Read the pull request](https://github.com/Loupystudio-software/Freewrite/pull/5) · [Upstream project](https://github.com/Loupystudio-software/Freewrite).
+[Browse all repositories ↗](https://github.com/Pranjhi?tab=repositories)
 
 ## Tools I reach for
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T11:23:20+05:30",
+  "generatedAt": "2026-12-04",
   "title": "Design System: Pranjhi Singh — GitHub profile",
   "extensions": {
     "motion": [],
@@ -11,13 +11,59 @@
         "value": "600px"
       }
     ],
+    "artwork": {
+      "introGradient": {
+        "type": "linear",
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1,
+        "stops": [
+          {
+            "offset": 0,
+            "token": "midnight-start",
+            "value": "#111015"
+          },
+          {
+            "offset": 1,
+            "token": "midnight-end",
+            "value": "#2c2039"
+          }
+        ]
+      },
+      "introBorder": {
+        "color": "#4c3b60",
+        "width": 1
+      },
+      "secondaryActionBorder": {
+        "color": "#604b76",
+        "width": 1
+      },
+      "actionWidths": {
+        "live-demo": 116,
+        "github": 98,
+        "technical-notes": 116,
+        "read-pr": 104,
+        "upstream": 112
+      },
+      "actionHeight": 44
+    },
     "hostBehavior": {
       "renderer": "GitHub native Markdown and sanitized HTML; no custom README CSS.",
-      "identity": "Left-aligned native H1, role and contact links.",
-      "projects": "Five H3 entries with images requesting width 420; GitHub caps them to available width. Full-width text follows each image.",
-      "tradeoff": "The individual project flow uses more vertical scrolling than the previous grid.",
-      "interactionStates": "GitHub owns native link and disclosure hover/focus states.",
-      "archive": "Previous eight assets/profile banner, role and contact SVGs remain historical and unused. assets/universe is the earlier archive."
+      "identity": "Unchanged left-aligned native H1, role and contact links.",
+      "projects": {
+        "columns": 2,
+        "rows": 3,
+        "cells": 6,
+        "columnWidth": "50%",
+        "requestedImageWidth": 390,
+        "imageAspectRatio": "natural",
+        "content": "Five personal applications and one labelled external Freewrite contribution."
+      },
+      "mobile": "The table remains two columns; text wraps. The 600px breakpoint selects introduction artwork only.",
+      "interactionStates": "Native anchors and disclosures inherit GitHub interaction states; action SVGs have no custom states.",
+      "limits": "No fixed cell heights, equal action baselines, custom page background or responsive card stacking. Final native GitHub preview is pending.",
+      "archive": "Previous eight banner, role and contact SVGs remain historical and unused; assets/universe retains the earlier archive."
     }
   },
   "components": [
@@ -25,49 +71,91 @@
       "name": "Static introduction",
       "kind": "custom",
       "refersTo": "intro",
-      "description": "Actual static SVG from assets/profile/intro.svg. No animation or interactive states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"205\" viewBox=\"0 0 980 205\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><rect width=\"980\" height=\"205\" rx=\"8\" fill=\"#181724\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"44\" y=\"86\" font-size=\"51\" font-weight=\"600\" fill=\"#f4f2ff\">Building useful things.</text>\n  <text x=\"44\" y=\"142\" font-size=\"37\" font-weight=\"400\" fill=\"#b39aff\">Learning what comes next.</text>\n</g></svg>\n",
-      "css": ":host{display:block}svg{display:block;width:100%;height:auto}"
+      "description": "Actual authored vector from assets/profile/intro.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"980\" height=\"205\" viewBox=\"0 0 980 205\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><defs><linearGradient id=\"midnight\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#111015\"/><stop offset=\"1\" stop-color=\"#2c2039\"/></linearGradient></defs>\n<rect x=\"1\" y=\"1\" width=\"978\" height=\"203\" rx=\"14\" fill=\"url(#midnight)\" stroke=\"#4c3b60\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"44\" y=\"86\" font-size=\"51\" font-weight=\"600\" fill=\"#f1ebff\">Building useful things.</text>\n  <text x=\"44\" y=\"142\" font-size=\"37\" font-weight=\"400\" fill=\"#c1a6ff\">Learning what comes next.</text>\n</g></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     },
     {
       "name": "Mobile static introduction",
       "kind": "custom",
       "refersTo": "intro-mobile",
-      "description": "Actual static SVG from assets/profile/intro-mobile.svg. No animation or interactive states.",
-      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"195\" viewBox=\"0 0 600 195\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><rect width=\"600\" height=\"195\" rx=\"8\" fill=\"#181724\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"32\" y=\"78\" font-size=\"39\" font-weight=\"600\" fill=\"#f4f2ff\">Building useful things.</text>\n  <text x=\"32\" y=\"134\" font-size=\"29\" font-weight=\"400\" fill=\"#b39aff\">Learning what comes next.</text>\n</g></svg>\n",
-      "css": ":host{display:block}svg{display:block;width:100%;height:auto}"
+      "description": "Actual authored vector from assets/profile/intro-mobile.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"195\" viewBox=\"0 0 600 195\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Building useful things. Learning what comes next.</title><defs><linearGradient id=\"midnight\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#111015\"/><stop offset=\"1\" stop-color=\"#2c2039\"/></linearGradient></defs>\n<rect x=\"1\" y=\"1\" width=\"598\" height=\"193\" rx=\"14\" fill=\"url(#midnight)\" stroke=\"#4c3b60\"/>\n<g font-family=\"Arial,Helvetica,sans-serif\">\n  <text x=\"32\" y=\"78\" font-size=\"39\" font-weight=\"600\" fill=\"#f1ebff\">Building useful things.</text>\n  <text x=\"32\" y=\"134\" font-size=\"29\" font-weight=\"400\" fill=\"#c1a6ff\">Learning what comes next.</text>\n</g></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Live Demo",
+      "kind": "custom",
+      "refersTo": "action-primary",
+      "description": "Actual authored vector from assets/profile/action-live-demo.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"116\" height=\"44\" viewBox=\"0 0 116 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Live Demo</title><rect x=\".5\" y=\".5\" width=\"115\" height=\"43\" rx=\"7\" fill=\"#c1a6ff\" stroke=\"#c1a6ff\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#21132f\">Live Demo</text><path d=\"M89 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#21132f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Read PR",
+      "kind": "custom",
+      "refersTo": "action-primary",
+      "description": "Actual authored vector from assets/profile/action-read-pr.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"44\" viewBox=\"0 0 104 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Read PR</title><rect x=\".5\" y=\".5\" width=\"103\" height=\"43\" rx=\"7\" fill=\"#c1a6ff\" stroke=\"#c1a6ff\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#21132f\">Read PR</text><path d=\"M77 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#21132f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "GitHub",
+      "kind": "custom",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-github.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"98\" height=\"44\" viewBox=\"0 0 98 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">GitHub</title><rect x=\".5\" y=\".5\" width=\"97\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">GitHub</text><path d=\"M71 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Tech notes",
+      "kind": "custom",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-technical-notes.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"116\" height=\"44\" viewBox=\"0 0 116 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Tech notes</title><rect x=\".5\" y=\".5\" width=\"115\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">Tech notes</text><path d=\"M89 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
+    },
+    {
+      "name": "Upstream",
+      "kind": "custom",
+      "refersTo": "action-secondary",
+      "description": "Actual authored vector from assets/profile/action-upstream.svg. Static artwork; README anchors supply navigation and GitHub owns focus/hover behavior.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"112\" height=\"44\" viewBox=\"0 0 112 44\" role=\"img\" aria-labelledby=\"title\"><title id=\"title\">Upstream</title><rect x=\".5\" y=\".5\" width=\"111\" height=\"43\" rx=\"7\" fill=\"#292131\" stroke=\"#604b76\"/><text x=\"14\" y=\"27\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#e4d8f6\">Upstream</text><path d=\"M85 27l10-10m-9 0h9v9\" fill=\"none\" stroke=\"#e4d8f6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
+      "css": ":host{display:block}svg{display:block;max-width:100%;height:auto}"
     }
   ],
   "narrative": {
     "northStar": "A personal engineering notebook",
-    "overview": "Left-aligned selectable identity and contact text introduces a static original motto. Five individual project entries and a separate external contribution establish Pranjhi's own reading structure within the existing palette.",
+    "overview": "Pranjhi's name, role and contact links lead as left-aligned native text. Midnight Violet artwork frames her original motto, “Building useful things. Learning what comes next.” A six-cell project table pairs real screenshots with selectable descriptions and evidence links.\n\nThis is the GitHub README surface. The live portfolio website is outside this refinement. The reference profile is historical inspiration; its wording, assets and personal facts are not a layout contract.",
     "keyCharacteristics": [
-      "Native identity and contact text.",
-      "Two static introduction SVGs.",
-      "Five individual project entries with 420px requested images.",
-      "External contribution presented separately as submitted for review."
+      "native identity text",
+      "restrained static artwork",
+      "real screenshots",
+      "clearly labelled ownership",
+      "linked evidence"
     ],
     "rules": [
       {
         "name": "The Native Host Rule",
-        "body": "GitHub owns host typography, image sizing, links and focus states.",
+        "body": "GitHub owns page colors, typography, table rendering and link interaction states.",
         "section": "colors"
       },
       {
         "name": "The Evidence Rule",
-        "body": "Preserve evidence and distinguish owned applications, external contributions, credentials and honours.",
+        "body": "Preserve authentic sources and distinguish owned applications, external contributions, public source, technical notes, credentials and recognition.",
         "section": "components"
       }
     ],
     "dos": [
-      "Do regenerate only the introduction pair from scripts/build_profile_header.py.",
-      "Do keep factual identity and project descriptions in native text.",
-      "Do preserve existing screenshots and the activity pipeline."
+      "Do regenerate the introduction pair and five action images with `scripts/build_profile_header.py` and commit source plus outputs.",
+      "Do keep identity and factual project content in native selectable text.",
+      "Do preserve real screenshots, honest demo limitations and the unchanged activity pipeline.",
+      "Do verify the final result with GitHub's native renderer."
     ],
     "donts": [
-      "Don't restore the previous project grid or contact badges.",
-      "Don't represent submitted external work as merged or owned.",
-      "Don't claim control over GitHub rendering."
+      "Don't copy the reference profile's wording, assets or personal facts.",
+      "Don't promise custom hover states, responsive table stacking, fixed card heights or aligned action baselines.",
+      "Don't invent metrics, credentials, GitHub awards, upstream acceptance or control over GitHub rendering."
     ]
   }
 }

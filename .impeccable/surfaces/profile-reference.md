@@ -1,26 +1,27 @@
 # Personal GitHub engineering notebook
 
-Mode: Read, with selectable identity text, real project screenshots and linked evidence.
+Mode: Read, with selectable identity, real screenshots and linked evidence. Surface: GitHub profile README only; the live portfolio website is untouched.
 
 ## Direction contract
 
-- World: Pranjhi's own engineering notebook within native GitHub. The established graphite/violet/cyan identity remains; the static introduction uses graphite, lavender and violet, while activity keeps its existing palette.
-- First viewport: left-aligned native H1, engineering role and four text contact links, followed by a two-line original motto and factual introduction.
-- Visitor path: identity/contact → motto/introduction → Engineering at work → five individual project entries → separate external contribution → tools → credentials → recognition → GitHub activity → education/perspective.
-- Signature treatment: two static SVGs repeat the original footer motto, “Building useful things. Learning what comes next.” No header animation is present. Links and disclosures remain native GitHub controls; the existing contribution snake is unchanged.
-- Cross-surface rules: intro canvases are 980 × 205 and 600 × 195, selected at a maximum viewport width of 600px and rendered at 100% document width. Each project requests a 420px image, capped by the host, followed by full-width text. No custom README CSS is shipped.
-- Tradeoff: five individual entries give descriptions more room and require more scrolling than the prior grid. Final image sizing, typography, interaction states and sanitization belong to GitHub's renderer.
+- World: original engineering notebook with Midnight Violet introduction/action artwork, native GitHub text and unchanged activity graphics.
+- First viewport: unchanged left-aligned H1, engineering role and four contact links, then the original two-line motto and factual introduction.
+- Visitor path: identity/contact → motto/introduction → Engineering at work → Projects & open source → tools → credentials → recognition → activity → education/perspective.
+- Composition: a native HTML table has two 50% columns and three rows, containing five personal applications and one explicitly external Freewrite contribution. Each real image requests width 390 and keeps its natural aspect ratio. Descriptions and technology remain selectable text.
+- Artwork: 980 × 205 and 600 × 195 introduction variants, selected at maximum viewport width 600px; diagonal midnight gradient, violet border and 14-unit corners. Five 44-unit-high SVG action labels live inside native anchors and have descriptive destination-specific alt text.
+- Host constraints: GitHub controls typography, table borders, row sizing, links, focus and hover. The table remains two columns on mobile and text wraps. No fixed card height, equal action-baseline alignment, custom page background or responsive project breakpoint is promised.
+- Evidence: Portfolio and Spider Buddy explicitly disclose unpublished application source and link public technical notes. Freewrite links its verified merged PR; it is not presented as an owned application.
 
-## Quality bar
+## Request history
 
-The original reference https://github.com/sharma-prawal was inspected on 4 December 2026. It is historical inspiration, not the current layout contract. The user judged the earlier attempt too close and requested another attempt with more originality. The current bounded refinement removes name-banner composition, rotating roles, colored contact badges, metric table, emoji headings and project grid, while retaining real facts and the established palette.
+The reference [sharma-prawal](https://github.com/sharma-prawal) was inspected on 4 December 2026. The user first said “Use it as inspiration only”, then “can we change a little more looks full copy” and “TRY AGAIN”. That led to the earlier individual-entry layout. The latest explicit grid request supersedes that iteration's “don't restore the grid” guidance. Wording, assets and facts must remain Pranjhi's own.
 
-## User confirmation
-
-The user first clarified “Use it as inspiration only”, then said “can we change a little more looks full copy” and “TRY AGAIN”. Existing authorization covers routine reversible profile edits and PR creation. No merge is authorized.
+Routine reversible profile edits and updating the existing PR are authorized. No merge or deployment is authorized by this refinement.
 
 ## Implementation and evidence
 
-The current generator writes only the static introduction pair. The previous eight banner/role/badge SVGs and Freewrite screenshot are retained historical assets, unused by the current README. Freewrite is a separate external contribution with a verified upstream merge and no application-ownership claim. Five existing demo screenshots, credentials and the activity data pipeline remain unchanged.
+`scripts/build_profile_header.py` writes two introduction SVGs and five action SVGs. Previous banner/role/contact artwork remains historical and unused. Five existing demo screenshots and the existing Freewrite contribution image are reused unchanged. The Freewrite merge was verified on 4 December 2026. Employment, credential, recognition and activity facts remain unchanged.
 
-Current desktop 1280px and mobile 390px captures in both light and dark themes are in `.impeccable/review/own-voice/`. The local preview showed no broken images or horizontal mobile overflow. All 18 tests and the local validator passed. The fresh independent reviewer scored UI findings 1–5 and documentation finding 6 resolved. Final disposition: “ship” for the six reviewed findings, not an exhaustive audit. The prior context launcher/detector could not execute because of `Permission denied`; checks use the manual source/preview workflow, with no claim those tools passed. No new raster mockup or approved visual comp is implied.
+The earlier `.impeccable/review/own-voice/` desktop/mobile light/dark captures and six-finding “ship” verdict apply to the preceding individual-entry layout, not this new grid. The earlier context launcher/detector failed with `Permission denied`; neither is claimed as passing.
+
+For this refinement, 18 tests, the local profile validator and diff check passed. The local preview at `http://127.0.0.1:8768/` (dark) and `/light` is an approximation; final GitHub-native preview remains pending. Authored vectors were generated locally without raster editing or a new approved mockup. No live website deployment or PR merge has occurred in this refinement.
