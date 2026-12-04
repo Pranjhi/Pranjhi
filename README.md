@@ -83,7 +83,7 @@ A video discovery space with real YouTube embeds, curated search and category fi
 ## Contributing beyond my own projects
 
 **[Freewrite — conversation IDs in the inspector](https://github.com/Loupystudio-software/Freewrite/pull/5)**<br />
-A focused contribution to an external narrative editor: display the stored Dialogue System conversation ID, with the existing Auto fallback. Submitted for upstream review. Local build, type checks and import/export checks passed. [Read the pull request](https://github.com/Loupystudio-software/Freewrite/pull/5) · [Upstream project](https://github.com/Loupystudio-software/Freewrite).
+A focused contribution to an external narrative editor: display the stored Dialogue System conversation ID, with the existing Auto fallback. **Merged upstream on 4 December 2026.** Local build, type checks and import/export checks passed. [Read the pull request](https://github.com/Loupystudio-software/Freewrite/pull/5) · [Upstream project](https://github.com/Loupystudio-software/Freewrite).
 
 ## Tools I reach for
 

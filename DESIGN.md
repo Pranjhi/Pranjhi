@@ -67,7 +67,7 @@ The path is name and role, contact links, motto, factual introduction, Engineeri
 
 `scripts/build_profile_header.py` writes only `intro.svg` and `intro-mobile.svg`. Their canvases are 980 × 205 and 600 × 195, with left insets of 44 and 32 units. Both lines have a 56-unit baseline separation. `<picture>` selects the mobile image at a viewport maximum of 600px; the image is rendered at 100% document width and scales with its host.
 
-Each of the five projects is an individual H3 section with a linked image requesting width 420, followed by a full-width native description, action links and technology line. GitHub's image constraints cap the image to available space on narrower displays. This vertical flow gives text more room and costs more scrolling than the previous grid. Freewrite is separate native text under “Contributing beyond my own projects”, explicitly submitted for upstream review.
+Each of the five projects is an individual H3 section with a linked image requesting width 420, followed by a full-width native description, action links and technology line. GitHub's image constraints cap the image to available space on narrower displays. This vertical flow gives text more room and costs more scrolling than the previous grid. Freewrite is separate native text under “Contributing beyond my own projects”, linked to its verified merged upstream PR.
 
 The tool inventory remains a native table. Credentials and recognition remain lists; supplementary learning and the calendar use disclosures. Two existing activity cards request 400px widths, while language/snake/calendar graphics scale to the document. The year calendar remains an overview on phones. Local preview measurements are approximations; GitHub controls final sanitization, image sizing, caching and rendering.
 
@@ -84,7 +84,7 @@ The intro pair has an 8-unit corner radius and plain text geometry. Real screens
 - **Native identity and contacts:** left-aligned H1, engineering role and four text links. Interaction states are GitHub's native link behavior.
 - **Static introduction:** the original two-line motto on graphite, in desktop/mobile SVG variants. It has a descriptive SVG title and README alt text; it does not animate.
 - **Project entries:** five independent H3 sections, each with a 420px requested image width and full-width text. Source, live preview, labelled sample catalog and technical notes retain their accurate distinctions.
-- **External contribution:** a separate Freewrite paragraph links the open PR and upstream project, describing the conversation-ID fix as submitted for review. It does not imply application ownership, merge or upstream deployment.
+- **External contribution:** a separate Freewrite paragraph links the merged PR and upstream project, describing the verified conversation-ID contribution. It does not imply application ownership or an upstream deployment.
 - **Credentials and recognition:** native links preserve the distinction between exam credentials, course completions and professional honours. These are separate from GitHub-native achievements.
 - **Activity:** existing data generator and graphics are untouched. Snapshot dates and stale-on-refresh-failure behavior remain visible. Repository language bytes are not proficiency ratings.
 

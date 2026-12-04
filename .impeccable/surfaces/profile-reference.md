@@ -21,6 +21,6 @@ The user first clarified “Use it as inspiration only”, then said “can we c
 
 ## Implementation and evidence
 
-The current generator writes only the static introduction pair. The previous eight banner/role/badge SVGs and Freewrite screenshot are retained historical assets, unused by the current README. Freewrite is a separate external contribution submitted for review, with no ownership or merge claim. Five existing demo screenshots, credentials and the activity data pipeline remain unchanged.
+The current generator writes only the static introduction pair. The previous eight banner/role/badge SVGs and Freewrite screenshot are retained historical assets, unused by the current README. Freewrite is a separate external contribution with a verified upstream merge and no application-ownership claim. Five existing demo screenshots, credentials and the activity data pipeline remain unchanged.
 
 Current desktop 1280px and mobile 390px captures in both light and dark themes are in `.impeccable/review/own-voice/`. The local preview showed no broken images or horizontal mobile overflow. All 18 tests and the local validator passed. The fresh independent reviewer scored UI findings 1–5 and documentation finding 6 resolved. Final disposition: “ship” for the six reviewed findings, not an exhaustive audit. The prior context launcher/detector could not execute because of `Permission denied`; checks use the manual source/preview workflow, with no claim those tools passed. No new raster mockup or approved visual comp is implied.
