@@ -1,12 +1,14 @@
 # Current profile artwork and evidence provenance
 
-`scripts/build_profile_header.py` generates the eight original local SVGs in this directory: `banner.svg`, `banner-mobile.svg`, `roles.svg`, `roles-mobile.svg`, `linkedin.svg`, `portfolio.svg`, `credly.svg` and `email.svg`. They use system font stacks and authored geometric shapes; no reference-profile artwork, external font or generated portrait is embedded. The name banner and engineering diagram are presentation artwork, not application screenshots.
+`scripts/build_profile_header.py` now generates only `intro.svg` and `intro-mobile.svg`. These original static graphics reuse the earlier Pranjhi footer motto, “Building useful things. Learning what comes next.”, on the established graphite canvas with pale lavender and violet text. They use a system font stack and plain authored geometry, without external fonts, reference artwork or a generated portrait.
 
-The reference [sharma-prawal](https://github.com/sharma-prawal) was inspected on 4 December 2026 for compact hierarchy and a two-column project presentation. The user explicitly requested inspiration only. The resulting identity, graphite/violet/cyan artwork, wording and personal facts belong to Pranjhi's own profile.
+The earlier eight SVGs (`banner.svg`, `banner-mobile.svg`, `roles.svg`, `roles-mobile.svg`, `linkedin.svg`, `portfolio.svg`, `credly.svg`, `email.svg`) remain historical assets. The current README does not use them, and the current generator does not regenerate them.
+
+The reference [sharma-prawal](https://github.com/sharma-prawal) was inspected on 4 December 2026. The user initially requested inspiration only, then requested another attempt with more originality. The current profile uses native left-aligned identity/contact text, a static original motto and five individual project sections rather than the previous banner, animated roles, badges and grid. The user requested refinement within the existing palette; the activity palette remains unchanged.
 
 The five `assets/projects/*-real.jpg` application images are retained real browser captures from the repository's previous publication. Their source applications are not edited by this redesign. All five linked demos returned HTTP 200 on 4 December 2026 (India time). Portfolio and Spider Buddy link to technical notes rather than unpublished application-source repositories.
 
-`assets/projects/freewrite-contribution.jpg` is an unedited copy of `../growth/evidence/freewrite-conversation-id.jpg`. It shows a local Freewrite preview after importing an upstream public XML fixture, illustrating a focused seven-line change that displays Dialogue System conversation IDs in the inspector. It is evidence of the local contribution demonstration, not ownership of the upstream application or an upstream deployment. [Freewrite PR #5](https://github.com/Loupystudio-software/Freewrite/pull/5) was verified open and unmerged on 4 December 2026.
+`assets/projects/freewrite-contribution.jpg` is retained historical evidence, unused in the current README. It is an unedited copy of `../growth/evidence/freewrite-conversation-id.jpg`. It shows a local Freewrite preview after importing an upstream public XML fixture, illustrating a focused seven-line change that displays Dialogue System conversation IDs in the inspector. It is evidence of the local contribution demonstration, not ownership of the upstream application or an upstream deployment. [Freewrite PR #5](https://github.com/Loupystudio-software/Freewrite/pull/5) was verified open and unmerged on 4 December 2026.
 
 ## Preserved credential sources
 
@@ -22,4 +24,4 @@ The earlier [evidence record](../universe/PROVENANCE.md) remains intact. Verific
 
 These honours and learning records remain separate from GitHub-native achievements. The previous PRANJHI.EXE artwork remains archived in `assets/universe/`, with its original generation instructions in [DESIGN-AND-SOURCES.md](../../DESIGN-AND-SOURCES.md).
 
-GitHub activity still comes from the existing `scripts/update_activity.py` and contribution-snake pipeline. No activity values, data semantics or generators were changed for this compact layout. Snapshot dates and the last successful refresh remain the evidence for the activity artwork.
+GitHub activity still comes from the existing `scripts/update_activity.py` and contribution-snake pipeline. No activity values, data semantics or generators were changed for this layout refinement. Snapshot dates and the last successful refresh remain the evidence for the activity artwork.

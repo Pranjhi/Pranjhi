@@ -1,31 +1,19 @@
-<div align="center">
+# Pranjhi Singh
 
-<a href="https://pranjhi-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/profile/banner-mobile.svg" /><img src="assets/profile/banner.svg" width="100%" alt="Pranjhi Singh — Software Engineer · MERN Stack Developer · AI-Assisted Engineering" /></picture></a>
+**Software Engineer at Successive Digital** · MERN stack · AI-assisted engineering
 
-<picture><source media="(max-width: 600px)" srcset="assets/profile/roles-mobile.svg" /><img src="assets/profile/roles.svg" width="680" alt="Software Engineer at Successive Digital · MERN Stack Developer · AI-Assisted Engineering" /></picture>
+[Explore my portfolio ↗](https://pranjhi-portfolio.vercel.app) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/pranjhi-singh/) &nbsp; / &nbsp; [Email](mailto:pranjhisingh2208@gmail.com) &nbsp; / &nbsp; [Credly](https://www.credly.com/users/pranjhi-singh)
 
-<p>
-  <a href="https://www.linkedin.com/in/pranjhi-singh/"><img src="assets/profile/linkedin.svg" width="210" height="30" alt="LinkedIn · Connect" /></a>
-  <a href="https://pranjhi-portfolio.vercel.app"><img src="assets/profile/portfolio.svg" width="210" height="30" alt="Portfolio · Explore" /></a>
-  <a href="https://www.credly.com/users/pranjhi-singh"><img src="assets/profile/credly.svg" width="210" height="30" alt="Credly · Badges" /></a>
-  <a href="mailto:pranjhisingh2208@gmail.com"><img src="assets/profile/email.svg" width="210" height="30" alt="Email · Say hello" /></a>
-</p>
-
-</div>
-
-## 🚀 About me
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile/intro-mobile.svg" />
+  <img src="assets/profile/intro.svg" width="100%" alt="Building useful things. Learning what comes next." />
+</picture>
 
 I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ years of experience** building enterprise applications with React, Node.js, Express.js and MongoDB. I work across interfaces, GraphQL and REST APIs, with a growing interest in **system design, software architecture and AI engineering**.
 
 **Claude Certified Architect – Foundations** · **Apollo Graph Developer – Associate**. I use Claude, Claude Code and GitHub Copilot to support implementation, debugging and learning, with code review and validation as part of the process.
 
-### [Explore my full portfolio ↗](https://pranjhi-portfolio.vercel.app)
-
-| 3+ years | 5 live projects | 350+ problems |
-| :---: | :---: | :---: |
-| Professional software engineering | Working applications and browser demos | Data structures, algorithms and problem solving |
-
-## 💼 Experience
+## Engineering at work
 
 **Successive Digital · Associate Engineer**<br />
 *September 2023 – Present*
@@ -35,58 +23,69 @@ I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ y
 - Debug application issues, contribute to technology upgrades and support production releases.
 - Collaborate with engineering and product teams, using **Git and SonarQube** to support code quality.
 
-## 🛠️ Selected projects
+## Things I’ve made
 
-Real screenshots of the running applications. Open a demo, inspect the source, or read the implementation notes.
+Five working projects, from expressive interfaces to practical everyday tools. Each screenshot opens the live application or browser demo.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://pranjhi-portfolio.vercel.app"><img src="assets/projects/cursor-portfolio-real.jpg" alt="Cursor-Tracking Portfolio — Actual portfolio landing page with a cursor-responsive portrait" /></a>
-      <br /><b>Cursor-Tracking Portfolio</b> — A personal portfolio with a cursor-responsive portrait, reduced-motion support and a static touch fallback.
-      <br /><a href="https://pranjhi-portfolio.vercel.app">Live</a> · <a href="projects/cursor-tracking-portfolio.md">Technical notes</a>
-      <br /><sub>React · TypeScript · Canvas 2D · GSAP · Vite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://spider-buddy.vercel.app"><img src="assets/projects/spider-buddy-real.jpg" alt="Spider Buddy — Actual browser preview of the desktop reminder companion" /></a>
-      <br /><b>Spider Buddy</b> — A character-driven desktop reminder companion with scheduling, tray controls and Join, Snooze and Dismiss actions. The demo is its browser preview.
-      <br /><a href="https://spider-buddy.vercel.app">Live preview</a> · <a href="projects/spider-buddy.md">Technical notes</a>
-      <br /><sub>Electron · React · TypeScript · Three.js · WebGL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" alt="Mobile Vista — Actual device catalog with search, filters and comparison controls" /></a>
-      <br /><b>Mobile Vista</b> — Search, filter, shortlist and compare devices. The MERN project has a local Express/MongoDB API; the public demo uses a labelled sample catalog.
-      <br /><a href="https://mobile-vista-pranjhi.vercel.app">Live sample catalog</a> · <a href="https://github.com/Pranjhi/mobile-viesta-by-mern">Code</a>
-      <br /><sub>React · Ant Design · Node.js · Express · MongoDB</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" alt="Tandem — Actual workspace with grouped columns and editable task cards" /></a>
-      <br /><b>Tandem</b> — A task workspace with drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.
-      <br /><a href="https://tandem-pranjhi.vercel.app">Live workspace</a> · <a href="https://github.com/Pranjhi/Kanban-Board">Code</a>
-      <br /><sub>React · JavaScript · CSS · REST API · Local Storage</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://frame-pranjhi.vercel.app"><img src="assets/projects/video-discovery-real.jpg" alt="Frame — Actual video discovery interface with real YouTube thumbnails" /></a>
-      <br /><b>Frame</b> — A video discovery space with real YouTube embeds, curated search and category filters, plus browser-local watch later, likes and history.
-      <br /><a href="https://frame-pranjhi.vercel.app">Live</a> · <a href="https://github.com/Pranjhi/My-YouTube-Clone">Code</a>
-      <br /><sub>React · JavaScript · YouTube Embed · Local Storage</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Loupystudio-software/Freewrite/pull/5"><img src="assets/projects/freewrite-contribution.jpg" alt="Freewrite contribution — Locally verified conversation inspector showing the imported Dialogue System conversation ID" /></a>
-      <br /><b>Freewrite contribution</b> — A focused fix to display Dialogue System conversation IDs in the inspector. Build, type checks and import/export checks passed locally.
-      <br /><a href="https://github.com/Loupystudio-software/Freewrite/pull/5">Read the PR</a> · <a href="https://github.com/Loupystudio-software/Freewrite">Upstream project</a>
-      <br /><sub>External open source · TypeScript · React</sub>
-    </td>
-  </tr>
-</table>
+### Cursor-Tracking Portfolio
+
+<a href="https://pranjhi-portfolio.vercel.app"><img width="420" src="assets/projects/cursor-portfolio-real.jpg" alt="Cursor-Tracking Portfolio — Actual portfolio landing page with a cursor-responsive portrait" /></a>
+
+A personal portfolio with a cursor-responsive portrait, reduced-motion support and a static touch fallback.
+
+<a href="https://pranjhi-portfolio.vercel.app">Live</a> · <a href="projects/cursor-tracking-portfolio.md">Technical notes</a>
+
+<sub>React · TypeScript · Canvas 2D · GSAP · Vite</sub>
+
+### Spider Buddy
+
+<a href="https://spider-buddy.vercel.app"><img width="420" src="assets/projects/spider-buddy-real.jpg" alt="Spider Buddy — Actual browser preview of the desktop reminder companion" /></a>
+
+A character-driven desktop reminder companion with scheduling, tray controls and Join, Snooze and Dismiss actions. The demo is its browser preview.
+
+<a href="https://spider-buddy.vercel.app">Live preview</a> · <a href="projects/spider-buddy.md">Technical notes</a>
+
+<sub>Electron · React · TypeScript · Three.js · WebGL</sub>
+
+### Mobile Vista
+
+<a href="https://mobile-vista-pranjhi.vercel.app"><img width="420" src="assets/projects/mobile-vista-real.jpg" alt="Mobile Vista — Actual device catalog with search, filters and comparison controls" /></a>
+
+Search, filter, shortlist and compare devices. The MERN project has a local Express/MongoDB API; the public demo uses a labelled sample catalog.
+
+<a href="https://mobile-vista-pranjhi.vercel.app">Live sample catalog</a> · <a href="https://github.com/Pranjhi/mobile-viesta-by-mern">Code</a>
+
+<sub>React · Ant Design · Node.js · Express · MongoDB</sub>
+
+### Tandem
+
+<a href="https://tandem-pranjhi.vercel.app"><img width="420" src="assets/projects/kanban-board-real.jpg" alt="Tandem — Actual workspace with grouped columns and editable task cards" /></a>
+
+A task workspace with drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.
+
+<a href="https://tandem-pranjhi.vercel.app">Live workspace</a> · <a href="https://github.com/Pranjhi/Kanban-Board">Code</a>
+
+<sub>React · JavaScript · CSS · REST API · Local Storage</sub>
+
+### Frame
+
+<a href="https://frame-pranjhi.vercel.app"><img width="420" src="assets/projects/video-discovery-real.jpg" alt="Frame — Actual video discovery interface with real YouTube thumbnails" /></a>
+
+A video discovery space with real YouTube embeds, curated search and category filters, plus browser-local watch later, likes and history.
+
+<a href="https://frame-pranjhi.vercel.app">Live</a> · <a href="https://github.com/Pranjhi/My-YouTube-Clone">Code</a>
+
+<sub>React · JavaScript · YouTube Embed · Local Storage</sub>
+
 
 <sub>Portfolio and Spider Buddy currently have public technical notes rather than public application-source repositories. <a href="https://github.com/Pranjhi?tab=repositories">Browse all repositories →</a></sub>
 
-## 🧰 Tech stack
+## Contributing beyond my own projects
+
+**[Freewrite — conversation IDs in the inspector](https://github.com/Loupystudio-software/Freewrite/pull/5)**<br />
+A focused contribution to an external narrative editor: display the stored Dialogue System conversation ID, with the existing Auto fallback. Submitted for upstream review. Local build, type checks and import/export checks passed. [Read the pull request](https://github.com/Loupystudio-software/Freewrite/pull/5) · [Upstream project](https://github.com/Loupystudio-software/Freewrite).
+
+## Tools I reach for
 
 | Area | Technologies |
 | :--- | :--- |
@@ -97,7 +96,7 @@ Real screenshots of the running applications. Open a demo, inspect the source, o
 | Tools & quality | Git · GitHub · Postman · SonarQube |
 | AI-assisted engineering | Claude · Claude Code · GitHub Copilot |
 
-## 🏅 Certifications
+## Credentials & continued learning
 
 - **Anthropic** — [Claude Certified Architect – Foundations](https://www.credly.com/badges/f556d119-cb38-40d8-8946-9607abce8185), issued August 2026; expires August 2027.
 - **Apollo GraphQL** — [Graph Developer – Associate](assets/apollo-graphql.jpeg), February 2024; no expiry.
@@ -116,14 +115,14 @@ Real screenshots of the running applications. Open a demo, inspect the source, o
 
 [View my public Credly wallet ↗](https://www.credly.com/users/pranjhi-singh)
 
-## 🎖️ Honours & problem solving
+## Recognition & practice
 
 - **Star Performer Award** · Successive Digital · March 2026 — recognised for consistent excellence and contributions to the organisation.
 - **CODEKAZE 2023** — Round 2, All India Rank **4574**. [View certificate](assets/codekaze-2023.jpeg).
 - **350+ coding problems solved**, with continued practice in data structures and algorithms.
 - **LeetCode 100 Days Badge · 2023** — [view badge evidence](assets/leetcode-100-days.jpeg).
 
-## 📊 GitHub activity
+## GitHub activity
 
 <p align="center">
   <img src="assets/stats-dark.svg" width="400" alt="Public GitHub repository statistics with the actual snapshot date printed on the card" />
@@ -149,13 +148,10 @@ Real screenshots of the running applications. Open a demo, inspect the source, o
 
 </details>
 
-## 🎓 Education & more
+## Education & perspective
 
 **B.Tech in Information Technology · 2020–2024**
 
 I value curiosity, consistency, thoughtful engineering and continuous learning.
 
-<p align="center">
-  Open to conversations about full-stack development, software architecture and AI-assisted engineering.
-  <br /><a href="https://www.linkedin.com/in/pranjhi-singh/">LinkedIn</a> · <a href="mailto:pranjhisingh2208@gmail.com">Email</a> · <a href="https://pranjhi-portfolio.vercel.app">Portfolio</a>
-</p>
+Open to conversations about full-stack development, software architecture and AI-assisted engineering. [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/pranjhi-singh/)
