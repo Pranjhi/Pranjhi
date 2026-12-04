@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/typing-dark.svg" />
-  <img src="assets/profile/typing.svg" width="420" height="44" alt="Software Engineer · MERN Stack Developer · Full-stack Developer · AI-assisted Development" />
+  <img src="assets/profile/typing.svg" width="420" height="44" alt="AI-assisted Development · Full-stack Developer · MERN Stack Developer · Software Engineer" />
 </picture>
 
 **Software Engineer at Successive Digital** · MERN stack · AI-assisted engineering
