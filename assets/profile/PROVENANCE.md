@@ -25,3 +25,8 @@ The earlier [evidence record](../universe/PROVENANCE.md) remains intact. Verific
 These honours and learning records remain separate from GitHub-native achievements. The previous PRANJHI.EXE artwork remains archived in `assets/universe/`, with its original generation instructions in [DESIGN-AND-SOURCES.md](../../DESIGN-AND-SOURCES.md).
 
 GitHub activity still comes from the existing `scripts/update_activity.py` and contribution-snake pipeline. No activity values, data semantics or generators were changed for this layout refinement. Snapshot dates and the last successful refresh remain the evidence for the activity artwork.
+
+
+## Header navigation — 4 December 2026
+
+The four `nav-*.svg` files come from `scripts/build_header_navigation.py`, independently of the retained project-action generator. They replace only the header's four plain links. Portfolio is violet with a globe and external arrow; LinkedIn uses brand blue and the recognizable white [in] silhouette ([brand reference](https://brand.linkedin.com/in-logo)); Credly is orange with an authored certification icon; Contact is emerald with an authored envelope. Rounded 48-unit button faces sit in 56-unit canvases with built-in wrap gutters. No external fonts, CSS hover, JavaScript, Shields.io service or raster assets are used. Destinations remain unchanged.
