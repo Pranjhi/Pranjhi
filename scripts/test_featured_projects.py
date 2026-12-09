@@ -45,3 +45,21 @@ class FeaturedProjectTests(unittest.TestCase):
             (self.root / 'README.md').write_text(content)
             with self.assertRaises(ValueError): synchronize(self.root)
             self.assertEqual((self.root / 'README.md').read_text(), content)
+
+    def test_source_is_a_repository_not_a_profile_or_issue(self):
+        for source in ('https://github.com/Pranjhi', 'https://github.com/Pranjhi/demo/issues/1',
+                       'https://github.com/Pranjhi/demo?token=example'):
+            with self.subTest(source=source), self.assertRaises(ValueError):
+                cards([{**self.projects[0], 'source': source}, self.projects[1]], self.root)
+
+    def test_screenshot_must_be_an_image_not_an_existing_document(self):
+        with self.assertRaises(ValueError):
+            cards([{**self.projects[0], 'image': 'README.md'}, self.projects[1]], self.root)
+
+    def test_optional_project_notes_are_local_and_existing(self):
+        (self.root / 'projects/one.md').write_text('# One')
+        output = cards([{**self.projects[0], 'details': 'projects/one.md'}, self.projects[1]], self.root)
+        self.assertIn('href="projects/one.md"', output)
+        for path in ('../outside.md', 'projects/missing.md', 'shot.jpg', ''):
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                cards([{**self.projects[0], 'details': path}, self.projects[1]], self.root)
