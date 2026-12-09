@@ -2,6 +2,7 @@
 import argparse
 import html
 import json
+import re
 import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -24,14 +25,24 @@ def cards(projects, root=ROOT):
             raise ValueError('Featured project names must be unique')
         names.add(project['name'])
         image = (root / project['image']).resolve()
-        if not image.is_relative_to(root.resolve()) or not image.is_file():
+        if not image.is_relative_to(root.resolve()) or not image.is_file() or image.suffix.lower() not in {'.jpg', '.jpeg', '.png', '.webp', '.svg'}:
             raise ValueError('Project screenshot must exist inside the repository')
         for key in ('demo', 'source'):
             url = urlsplit(project[key])
             if url.scheme != 'https' or not url.hostname or url.username or url.password:
                 raise ValueError('Project links must be public HTTPS URLs without credentials')
-        if urlsplit(project['source']).hostname != 'github.com':
-            raise ValueError('Source must link to GitHub')
+        source = urlsplit(project['source'])
+        if source.hostname != 'github.com' or not re.fullmatch(r'/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?', source.path) or source.query or source.fragment:
+            raise ValueError('Source must link to a GitHub repository')
+        details_link = ''
+        if 'details' in project:
+            details = project['details']
+            if not isinstance(details, str) or not details.strip():
+                raise ValueError('Project details must name a local Markdown document')
+            document = (root / details).resolve()
+            if not document.is_relative_to(root.resolve()) or document.suffix != '.md' or not document.is_file():
+                raise ValueError('Project details must exist inside the repository')
+            details_link = f'<p><a href="{html.escape(details, quote=True)}">Architecture &amp; implementation</a></p>\n'
         p = {k: html.escape(project[k], quote=True) for k in fields}
         output.append(f'''<td width="50%" valign="top">
 <h3>{p['name']}</h3>
@@ -40,7 +51,7 @@ def cards(projects, root=ROOT):
 <p>{p['description']}</p>
 <p><sub>{p['stack']}</sub></p>
 <p><a href="{p['demo']}"><img src="assets/profile/action-live-demo.svg" alt="{p['name']} — Live Demo" height="44" /></a> <a href="{p['source']}"><img src="assets/profile/action-github.svg" alt="{p['name']} — GitHub source" height="44" /></a></p>
-</td>''')
+{details_link}</td>''')
     return '\n'.join(output + ['</tr>\n</table>'])
 
 

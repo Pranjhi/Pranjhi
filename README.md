@@ -5,11 +5,11 @@
   <img src="assets/profile/typing.svg" width="420" height="44" alt="AI-assisted Development · Full-stack Developer · MERN Stack Developer · Software Engineer" />
 </picture>
 
-**Software Engineer at Successive Digital** · MERN stack · AI-assisted engineering
+**Software Engineer · MERN & TypeScript · Backend & APIs · MCP**
 
 <p>
   <a href="https://pranjhi-portfolio.vercel.app"><img src="assets/profile/nav-portfolio.svg" width="168" height="56" alt="Portfolio — explore my work ↗" /></a>
-  <a href="https://www.linkedin.com/in/pranjhi-singh/"><img src="assets/profile/nav-linkedin.svg" width="128" height="56" alt="LinkedIn — view my profile" /></a>
+  <a href="https://www.linkedin.com/in/pranjhi-singh-3706b926b/"><img src="assets/profile/nav-linkedin.svg" width="128" height="56" alt="LinkedIn — view my profile" /></a>
   <a href="https://www.credly.com/users/pranjhi-singh"><img src="assets/profile/nav-credly.svg" width="122" height="56" alt="Credly — view my credentials" /></a>
   <a href="mailto:pranjhisingh2208@gmail.com"><img src="assets/profile/nav-contact.svg" width="132" height="56" alt="Contact — email Pranjhi" /></a>
 </p>
@@ -19,7 +19,7 @@
   <img src="assets/profile/intro.svg" width="100%" alt="Building useful things. Learning what comes next." />
 </picture>
 
-I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ years of experience** building enterprise applications with React, Node.js, Express.js and MongoDB. I work across interfaces, GraphQL and REST APIs, with a growing interest in **system design, software architecture and AI engineering**.
+I'm **Pranjhi Singh**, an **Associate Engineer at Successive Digital** with **3+ years of professional software engineering experience**. I build React interfaces and Node.js services using the MERN stack, TypeScript, Apollo GraphQL and REST APIs. My work spans reusable frontend workflows, microservices, database and cloud-delivery integrations, with practical MCP server development experience.
 
 **Claude Certified Architect – Foundations** · **Apollo Graph Developer – Associate**. I use Claude, Claude Code and GitHub Copilot to support implementation, debugging and learning, with code review and validation as part of the process.
 
@@ -28,10 +28,11 @@ I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ y
 **Successive Digital · Associate Engineer**<br />
 *September 2023 – Present*
 
-- Develop and enhance full-stack applications using **React, Node.js, Express.js and MongoDB**.
-- Build API-connected interfaces and contribute to **GraphQL and REST** integration workflows.
-- Debug application issues, contribute to technology upgrades and support production releases.
-- Collaborate with engineering and product teams, using **Git and SonarQube** to support code quality.
+- Developed React and Apollo GraphQL connector workflows within a Node.js microservices platform integrating **90+ advertising data sources**.
+- Built dynamic forms and reusable connector templates, reducing connector implementation time from **about one month to 1–2 days**.
+- Contributed to data-delivery integrations across **AWS S3, Google Cloud, Azure ADLS and Snowflake**.
+- **Independently developed an MCP server** for AI-assisted ETL stream management.
+- Contributed to application upgrades, API integrations, performance improvements and production releases.
 
 ## Projects & open source
 
@@ -44,17 +45,19 @@ Two featured projects with public source, followed by more personal work and a m
 <h3>Mobile Vista</h3>
 <p><sub>MERN project · sample-catalog demo</sub></p>
 <a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" width="390" alt="Mobile Vista — actual application screenshot" /></a>
-<p>Search, filter, shortlist and compare devices. The source includes an Express/MongoDB API; the public demo uses a labelled sample catalog.</p>
-<p><sub>React · Ant Design · Node.js · Express · MongoDB</sub></p>
+<p>MERN device catalog with login, CRUD and CSV bulk-upload flows in the original management app. An Express/TypeScript API uses MongoDB; React and Ant Design power management. The public sample demo adds search, filters, comparison and saved devices.</p>
+<p><sub>React · Ant Design · Node.js · Express · TypeScript · MongoDB</sub></p>
 <p><a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Mobile Vista — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/profile/action-github.svg" alt="Mobile Vista — GitHub source" height="44" /></a></p>
+<p><a href="projects/mobile-vista.md">Architecture &amp; implementation</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Tandem</h3>
 <p><sub>React project · task workspace</sub></p>
 <a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" width="390" alt="Tandem — actual application screenshot" /></a>
-<p>Drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.</p>
-<p><sub>React · JavaScript · CSS · REST API · Local Storage</sub></p>
+<p>React task workspace with pointer/keyboard drag-and-drop, editable tasks, grouped boards, timeline and workload views. An abortable read-only API load is combined with browser-local changes. Assistant suggestions use labelled deterministic rules.</p>
+<p><sub>React · JavaScript · dnd-kit · REST API · localStorage · CSS</sub></p>
 <p><a href="https://tandem-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Tandem — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/profile/action-github.svg" alt="Tandem — GitHub source" height="44" /></a></p>
+<p><a href="projects/tandem.md">Architecture &amp; implementation</a></p>
 </td>
 </tr>
 </table>
@@ -110,14 +113,18 @@ Two featured projects with public source, followed by more personal work and a m
 
 ## Tools I reach for
 
+Professional work, personal projects and technical foundations; exploration is listed separately.
+
 | Area | Technologies |
 | :--- | :--- |
-| Frontend | React.js · JavaScript · TypeScript · HTML5 · CSS3 · Ant Design |
-| Backend & APIs | Node.js · Express.js · GraphQL · REST APIs |
-| Data | MongoDB · SQL |
-| Languages & foundations | JavaScript · Java · C++ · DSA · OOP · DBMS · Spring Boot |
+| Core languages | JavaScript · TypeScript · C++ · SQL |
+| Frontend | React.js · HTML5 · CSS3 · Ant Design |
+| Backend & APIs | Node.js · Express.js · GraphQL · Apollo GraphQL · REST APIs · Microservices |
+| Databases | MongoDB · SQL |
+| Cloud & data integrations | AWS S3 · Google Cloud · Azure ADLS · Snowflake |
+| AI engineering | MCP server development · AI-assisted development · Claude Code · GitHub Copilot |
 | Tools & quality | Git · GitHub · Postman · SonarQube |
-| AI-assisted engineering | Claude · Claude Code · GitHub Copilot |
+| Exploring | LLM integrations · Python · Java · Spring Boot |
 
 ## Credentials & continued learning
 
@@ -179,6 +186,4 @@ Two featured projects with public source, followed by more personal work and a m
 
 **B.Tech in Information Technology · 2020–2024**
 
-I value curiosity, consistency, thoughtful engineering and continuous learning.
-
-Open to conversations about full-stack development, software architecture and AI-assisted engineering. [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/pranjhi-singh/)
+Open to software engineering, backend and full-stack roles, including AI-enabled applications. [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/pranjhi-singh-3706b926b/)
