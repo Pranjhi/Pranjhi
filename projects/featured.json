@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Mobile Vista",
+    "category": "MERN project · sample-catalog demo",
+    "image": "assets/projects/mobile-vista-real.jpg",
+    "description": "Search, filter, shortlist and compare devices. The source includes an Express/MongoDB API; the public demo uses a labelled sample catalog.",
+    "stack": "React · Ant Design · Node.js · Express · MongoDB",
+    "demo": "https://mobile-vista-pranjhi.vercel.app",
+    "source": "https://github.com/Pranjhi/mobile-viesta-by-mern"
+  },
+  {
+    "name": "Tandem",
+    "category": "React project · task workspace",
+    "image": "assets/projects/kanban-board-real.jpg",
+    "description": "Drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.",
+    "stack": "React · JavaScript · CSS · REST API · Local Storage",
+    "demo": "https://tandem-pranjhi.vercel.app",
+    "source": "https://github.com/Pranjhi/Kanban-Board"
+  }
+]

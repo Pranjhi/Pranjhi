@@ -35,7 +35,33 @@ I'm **Pranjhi Singh**, a Software Engineer at **Successive Digital** with **3+ y
 
 ## Projects & open source
 
-Five personal projects and one contribution to an external project. Screenshots open the live demo or the merged pull request.
+Two featured projects with public source, followed by more personal work and a merged external contribution. Screenshots open the live demo or pull request.
+
+<!-- featured-projects:start -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Mobile Vista</h3>
+<p><sub>MERN project · sample-catalog demo</sub></p>
+<a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" width="390" alt="Mobile Vista — actual application screenshot" /></a>
+<p>Search, filter, shortlist and compare devices. The source includes an Express/MongoDB API; the public demo uses a labelled sample catalog.</p>
+<p><sub>React · Ant Design · Node.js · Express · MongoDB</sub></p>
+<p><a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Mobile Vista — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/profile/action-github.svg" alt="Mobile Vista — GitHub source" height="44" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Tandem</h3>
+<p><sub>React project · task workspace</sub></p>
+<a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" width="390" alt="Tandem — actual application screenshot" /></a>
+<p>Drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.</p>
+<p><sub>React · JavaScript · CSS · REST API · Local Storage</sub></p>
+<p><a href="https://tandem-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Tandem — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/profile/action-github.svg" alt="Tandem — GitHub source" height="44" /></a></p>
+</td>
+</tr>
+</table>
+<!-- featured-projects:end -->
+
+<details>
+<summary>More projects & open source</summary>
 
 <table>
 <tr>
@@ -60,30 +86,12 @@ Five personal projects and one contribution to an external project. Screenshots 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Mobile Vista</h3>
-<p><sub>Personal project · sample catalog</sub></p>
-<a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/projects/mobile-vista-real.jpg" width="390" alt="Mobile Vista — actual application screenshot" /></a>
-<p>Search, filter, shortlist and compare devices. The MERN project has a local Express/MongoDB API; the public demo uses a labelled sample catalog.</p>
-<p><sub>React · Ant Design · Node.js · Express · MongoDB</sub></p>
-<p><a href="https://mobile-vista-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Mobile Vista — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/mobile-viesta-by-mern"><img src="assets/profile/action-github.svg" alt="Mobile Vista — GitHub source" height="44" /></a></p>
-</td>
-<td width="50%" valign="top">
 <h3>Frame</h3>
 <p><sub>Personal project · video discovery</sub></p>
 <a href="https://frame-pranjhi.vercel.app"><img src="assets/projects/video-discovery-real.jpg" width="390" alt="Frame — actual application screenshot" /></a>
 <p>Real YouTube embeds, curated search and category filters, plus browser-local watch later, likes and history.</p>
 <p><sub>React · JavaScript · YouTube Embed · Local Storage</sub></p>
 <p><a href="https://frame-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Frame — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/My-YouTube-Clone"><img src="assets/profile/action-github.svg" alt="Frame — GitHub source" height="44" /></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Tandem</h3>
-<p><sub>Personal project · task workspace</sub></p>
-<a href="https://tandem-pranjhi.vercel.app"><img src="assets/projects/kanban-board-real.jpg" width="390" alt="Tandem — actual application screenshot" /></a>
-<p>Drag-and-drop, editable tasks, themes, a timeline and workload insights. Changes persist locally; the assistant demo uses labelled rules.</p>
-<p><sub>React · JavaScript · CSS · REST API · Local Storage</sub></p>
-<p><a href="https://tandem-pranjhi.vercel.app"><img src="assets/profile/action-live-demo.svg" alt="Tandem — Live Demo" height="44" /></a> <a href="https://github.com/Pranjhi/Kanban-Board"><img src="assets/profile/action-github.svg" alt="Tandem — GitHub source" height="44" /></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Freewrite</h3>
@@ -95,6 +103,8 @@ Five personal projects and one contribution to an external project. Screenshots 
 </td>
 </tr>
 </table>
+
+</details>
 
 [Browse all repositories ↗](https://github.com/Pranjhi?tab=repositories)
 
@@ -144,7 +154,7 @@ Five personal projects and one contribution to an external project. Screenshots 
   <img src="assets/activity-focus.svg" width="100%" alt="Most active recorded contribution window, with exact dates and counts; interior zero days remain visible" />
 </picture>
 
-<sub>The most active contiguous period in my recorded GitHub history. The cursor follows real active days; it never changes the counts. Refreshed daily, with the last successful snapshot retained.</sub>
+<sub>The most active contiguous period in my recorded GitHub history. The decorative snake follows real active days; it never changes the counts. Refreshed daily, with the last successful snapshot retained.</sub>
 
 <details>
 <summary>Recent year & repository languages</summary>

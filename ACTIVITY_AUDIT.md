@@ -45,6 +45,33 @@ The existing daily schedule remains 02:17 UTC / 07:47 India. The built-in GitHub
 
 The PR check also exercises a live read-only history fetch and isolated render, using the same existing token permission. It does not publish those verification outputs.
 
+## Follow-up audit — 9 December 2026
+
+The current native profile shows **49 contributions in the last year**. The latest exact-count snapshot records 2023: 23 contributions on 12 active days; 2024: 3 on two; 2025: zero; 2026 through the snapshot: 49 on four. These updated figures supersede the older snapshot above. The longest completed inactive period is 10 July 2024–2 December 2026; it remains visible in the full history data rather than being filled or compressed.
+
+Audited all **11 public repositories**, complete default-branch commit lists, branch names and PR collections. All use `main`, none is archived, and Freewrite is the only fork. There are 88 default-branch commits across them, including 18 upstream-authored commits in Freewrite's fork. The other 70 map to Pranjhi (48), GitHub Actions (15), another developer (six) and an unlinked original Mobile Vista author address (one). These are Git commit counts, not eligible contribution totals. The camera fix is now merged; retained recent codex branches are not evidence of lost old history.
+
+The account owner confirmed ownership of the unlinked Mobile Vista address and approved adding it to their personal account. It was added through GitHub's account verification flow, and GitHub's commit API now resolves the original commit author to **Pranjhi**: historical author attribution is recovered, with both original timestamps unchanged. The email itself is still marked **Unverified** and needs its mailbox verification completed. Calendar reprocessing can take up to 24 hours; no increased calendar total is assumed from the author mapping alone. No address is reproduced in this public document, no primary email was changed, and no shared history or commit dates were rewritten. Private contribution display was already enabled.
+
+The decorative snake now has a short staggered trail on the same accurate emerald focus calendar. It never removes cells, changes intensity or merges separate dates; linear 18-second motion is disabled for reduced-motion viewers. One or zero active dates do not animate. Light/dark/mobile variants use identical data. The recent-year graph and language-byte statistics remain available without duplicated streak/repository badges.
+
+Two public-source projects, Mobile Vista and Tandem, are featured. Other project descriptions, screenshots, demo/source links and the merged Freewrite contribution remain in the additional-projects disclosure. The Mobile Vista hosted demo is explicitly a sample catalog, not claimed as a hosted MongoDB backend.
+
+### Maintaining featured projects
+
+`projects/featured.json` is the curated source of truth. Update its descriptions, stack, actual screenshots and verified public demo/source URLs, then run:
+
+```sh
+python3 scripts/build_featured_projects.py
+python3 -m unittest discover -s scripts -p 'test_*.py'
+python3 scripts/build_featured_projects.py --check
+python3 scripts/validate_profile.py
+```
+
+CI rejects stale cards. The existing daily workflow also synchronizes them before validating and committing a complete successful snapshot. No new credentials, external animation service, dependency, token scope or repository setting is required. Automated updates retain the bot identity and make no commit when the generated content is unchanged. Failures leave the last successful **committed** README and artwork visible. Project product claims are curated rather than automatically invented from repository activity.
+
+31 local tests pass, covering exact counts, zero-day retention, reduced motion, failure preservation, unsafe/missing manifest fields, README synchronization boundaries and valid links/XML. Native rendering and upstream CI results are recorded with the submitted PR, rather than inferred from local checks.
+
 ## Validation
 
 - 26 Python tests currently pass, including exact SVG cell counts across all variants, real-date range selection, interior-zero retention, invalid-calendar rejection and preservation of old files on API/late-render failure.

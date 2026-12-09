@@ -38,6 +38,9 @@ jobs:
       - name: Validate profile links and SVGs
         run: python3 scripts/validate_profile.py
 
+      - name: Check curated project cards are synchronized
+        run: python3 scripts/build_featured_projects.py --check
+
       - name: Verify live GitHub history fetch and complete SVG generation
         env:
           GH_TOKEN: ${{ github.token }}
