@@ -75,10 +75,10 @@ def focus_svg(days, updated, dark=False, mobile=False):
     active = [day for day in selected if day['contributionCount']]
     total = sum(day['contributionCount'] for day in selected)
     period = f'{start:%d %b %Y} — {end:%d %b %Y}'
-    description = f'{total} contributions on {len(active)} active days. {period}. Most active contiguous window of up to 26 weeks, trimmed to at least eight weeks. Interior zero days are retained. Updated {updated} UTC.'
+    description = f'{total} contributions on {len(active)} active days. {period}. Most active contiguous window of up to 26 weeks, trimmed to at least eight weeks. Interior zero days are retained. A decorative snake follows active dates without changing counts. Updated {updated} UTC.'
     defs = ''.join(f'<linearGradient id="level-{i+1}" x2="0" y2="1"><stop stop-color="{color}"/><stop offset="1" stop-color="{color}" stop-opacity=".77"/></linearGradient>' for i,color in enumerate(colors))
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc"><title id="title">Contribution focus · {html.escape(period)}</title><desc id="desc">{html.escape(description)}</desc><defs>{defs}</defs>',
-           f'<style>text{{font-family:Arial,Helvetica,sans-serif;fill:{fg}}}.muted{{fill:{muted}}}.cursor{{animation:journey 18s cubic-bezier(.45,0,.2,1) infinite}}@media(prefers-reduced-motion:reduce){{.cursor{{display:none}}}}</style>',
+           f'<style>text{{font-family:Arial,Helvetica,sans-serif;fill:{fg}}}.muted{{fill:{muted}}}.snake-segment{{opacity:0;animation:journey 18s linear infinite}}@media(prefers-reduced-motion:reduce){{.snake{{display:none}}}}</style>',
            f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="12" fill="{bg}" stroke="{edge}"/>',
            f'<text x="24" y="{42 if mobile else 36}" font-size="{32 if mobile else 23}" font-weight="600">Contribution focus</text>',
            f'<text x="24" y="{74 if mobile else 62}" font-size="{19 if mobile else 14}" class="muted">Historical focus · {html.escape(period)}</text>',
@@ -105,14 +105,23 @@ def focus_svg(days, updated, dark=False, mobile=False):
             if count:
                 positions.append((day['date'],x+cell/2,y+cell/2))
     positions.sort()
-    if positions:
+    if len(positions) > 1:
         frames = []
         for i,(_,x,y) in enumerate(positions):
             point = 5 + (90*i/max(1,len(positions)-1))
             frames.append(f'{point:.3f}%{{transform:translate({x}px,{y}px);opacity:1}}')
         x0,y0=positions[0][1:];xn,yn=positions[-1][1:]
         out.append(f'<style>@keyframes journey{{0%{{transform:translate({x0}px,{y0}px);opacity:0}}'+''.join(frames)+f'100%{{transform:translate({xn}px,{yn}px);opacity:0}}}}</style>')
-        out.append(f'<g class="cursor" aria-hidden="true"><circle r="8" fill="none" stroke="{"#e1ffed" if dark else "#0e704a"}" stroke-width="2"/><circle r="3" fill="#52d69a"/></g>')
+        # The trail is decorative: no grid cell is removed, recolored or counted twice.
+        out.append('<g class="snake" aria-hidden="true">')
+        for segment in range(3, -1, -1):
+            size = 9 if segment == 0 else 7 - segment
+            fill = ('#e1ffed' if dark else '#074c32') if segment == 0 else '#42bd88'
+            out.append(f'<g class="snake-segment" style="animation-delay:{segment*.16:.2f}s"><rect x="{-size/2}" y="{-size/2}" width="{size}" height="{size}" rx="2" fill="{fill}"/>')
+            if segment == 0:
+                out.append(f'<circle cx="2" cy="-2" r="1" fill="{bg}"/><circle cx="2" cy="2" r="1" fill="{bg}"/>')
+            out.append('</g>')
+        out.append('</g>')
     fy = height-37
     out.append(f'<text x="24" y="{fy}" font-size="{16 if mobile else 12}" class="muted">Updated {updated} UTC · GitHub calendar</text>')
     labels = ['0','1–3','4–6','7–9','10+']

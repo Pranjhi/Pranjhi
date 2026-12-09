@@ -67,6 +67,23 @@ class FocusTests(unittest.TestCase):
             self.assertEqual(old.read_text(),'last successful snapshot')
             self.assertEqual(list(assets.iterdir()),[old])
 
+    def test_snake_is_decorative_and_inactive_calendars_do_not_animate(self):
+        for counts in ([0]*80, [0]*30+[1]+[0]*49):
+            svg = focus_svg(calendar(counts), '2023-03-21')
+            self.assertNotIn('class="snake"', svg)
+        source = calendar([0,1,0,4]*25)
+        for dark in (False, True):
+            for mobile in (False, True):
+                svg = focus_svg(source, source[-1]['date'], dark, mobile)
+                root = ET.fromstring(svg)
+                segments = [e for e in root.iter() if e.attrib.get('class') == 'snake-segment']
+                self.assertEqual(len(segments), 4)
+                self.assertIn('18s linear infinite', svg)
+                self.assertIn('.snake{display:none}', svg)
+                self.assertIn('aria-hidden="true"', svg)
+                self.assertEqual(sum(int(e.attrib['data-count']) for e in root.iter() if 'data-count' in e.attrib),
+                                 sum(d['contributionCount'] for d in select_focus(source)))
+
     def test_api_failure_cannot_overwrite_snapshot(self):
         with tempfile.TemporaryDirectory() as temp:
             old=Path(temp)/'activity.svg';old.write_text('known-good')
