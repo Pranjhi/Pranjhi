@@ -36,7 +36,7 @@ I'm **Pranjhi Singh**, an **Associate Engineer at Successive Digital** with **3+
 
 ## Projects & open source
 
-Two featured projects with public source, followed by more personal work and a merged external contribution. Screenshots open the live demo or pull request.
+Personal projects and a merged external contribution. Screenshots open the live demo or pull request.
 
 <!-- featured-projects:start -->
 <table>
@@ -62,9 +62,6 @@ Two featured projects with public source, followed by more personal work and a m
 </tr>
 </table>
 <!-- featured-projects:end -->
-
-<details>
-<summary>More projects & open source</summary>
 
 <table>
 <tr>
@@ -106,8 +103,6 @@ Two featured projects with public source, followed by more personal work and a m
 </td>
 </tr>
 </table>
-
-</details>
 
 [Browse all repositories ↗](https://github.com/Pranjhi?tab=repositories)
 
